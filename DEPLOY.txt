@@ -1,0 +1,17 @@
+指定部署：cecilia495/hsk-hanzi-tree，GitHub Pages免费托管。
+本次使用新建独立仓库，不涉及chinese仓库。
+
+当前基础大纲完整数据库再分发证据未满足，不能上传完整词库或触发实际公开部署。
+public-source文件清单不含data、originals、历史Git、词条截图。
+
+后续仅在取得适用于完整字词/等级/拼音/词性的公开数据库再分发依据后：
+1. 将授权证据摘要记录在release-rights.json的syllabus_evidence，将对应标志设为true。
+   该操作必须基于实际证据，不能用“可下载”“免费教学”或重复用户发布许可代替。
+2. 再将本地data/hsk.json提交到新仓库（当前.gitignore有意排除它）。
+3. Settings > Pages选择GitHub Actions；手动执行Publish Hanzi Tree。
+4. build作业先审核授权及完整性，再打包；成功后deploy作业才能上传Pages。
+5. 正式URL验收：HTTPS、匿名访问、28种范围、搜索、隐藏揭示、分页、语言切换、
+   数据SHA-256、无报错、字体请求成功、移动端无横向溢出。
+
+标准地址：https://cecilia495.github.io/hsk-hanzi-tree/
+本次不存在“已上线且通过正式URL功能测试”的声明。
