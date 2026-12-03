@@ -1,377 +1,294 @@
 {
-  "date": "2026-12-03",
-  "scope": "Local in-app browser after font replacement; not online acceptance",
+  "browser": "158.0.8127.89",
+  "url": "https://cecilia495.github.io/hsk-hanzi-tree/",
+  "testedAt": "2026-12-03T13:53:56.066Z",
   "ranges": [
     {
-      "from": 1,
-      "to": 1,
+      "lo": 1,
+      "hi": 1,
       "characters": 248,
       "words": 300,
       "links": 475,
-      "observed_in_browser": true,
+      "renderedRows": 4,
       "pass": true
     },
     {
-      "from": 1,
-      "to": 2,
+      "lo": 1,
+      "hi": 2,
       "characters": 371,
       "words": 500,
       "links": 801,
-      "observed_in_browser": true,
+      "renderedRows": 6,
       "pass": true
     },
     {
-      "from": 1,
-      "to": 3,
+      "lo": 1,
+      "hi": 3,
       "characters": 655,
       "words": 1000,
       "links": 1690,
-      "observed_in_browser": true,
+      "renderedRows": 13,
       "pass": true
     },
     {
-      "from": 1,
-      "to": 4,
+      "lo": 1,
+      "hi": 4,
       "characters": 1096,
       "words": 2000,
       "links": 3512,
-      "observed_in_browser": true,
+      "renderedRows": 27,
       "pass": true
     },
     {
-      "from": 1,
-      "to": 5,
+      "lo": 1,
+      "hi": 5,
       "characters": 1527,
       "words": 3600,
       "links": 6497,
-      "observed_in_browser": true,
+      "renderedRows": 41,
       "pass": true
     },
     {
-      "from": 1,
-      "to": 6,
+      "lo": 1,
+      "hi": 6,
       "characters": 1940,
       "words": 5400,
       "links": 9914,
-      "observed_in_browser": true,
+      "renderedRows": 59,
       "pass": true
     },
     {
-      "from": 1,
-      "to": 7,
+      "lo": 1,
+      "hi": 7,
       "characters": 3088,
       "words": 11000,
       "links": 21560,
-      "observed_in_browser": true,
+      "renderedRows": 173,
       "pass": true
     },
     {
-      "from": 2,
-      "to": 2,
+      "lo": 2,
+      "hi": 2,
       "characters": 200,
       "words": 200,
       "links": 326,
-      "observed_in_browser": true,
+      "renderedRows": 2,
       "pass": true
     },
     {
-      "from": 2,
-      "to": 3,
+      "lo": 2,
+      "hi": 3,
       "characters": 565,
       "words": 700,
       "links": 1215,
-      "observed_in_browser": true,
+      "renderedRows": 9,
       "pass": true
     },
     {
-      "from": 2,
-      "to": 4,
+      "lo": 2,
+      "hi": 4,
       "characters": 1048,
       "words": 1700,
       "links": 3037,
-      "observed_in_browser": true,
+      "renderedRows": 23,
       "pass": true
     },
     {
-      "from": 2,
-      "to": 5,
+      "lo": 2,
+      "hi": 5,
       "characters": 1498,
       "words": 3300,
       "links": 6022,
-      "observed_in_browser": true,
+      "renderedRows": 37,
       "pass": true
     },
     {
-      "from": 2,
-      "to": 6,
+      "lo": 2,
+      "hi": 6,
       "characters": 1918,
       "words": 5100,
       "links": 9439,
-      "observed_in_browser": true,
+      "renderedRows": 55,
       "pass": true
     },
     {
-      "from": 2,
-      "to": 7,
+      "lo": 2,
+      "hi": 7,
       "characters": 3071,
       "words": 10700,
       "links": 21085,
-      "observed_in_browser": true,
+      "renderedRows": 169,
       "pass": true
     },
     {
-      "from": 3,
-      "to": 3,
+      "lo": 3,
+      "hi": 3,
       "characters": 480,
       "words": 500,
       "links": 889,
-      "observed_in_browser": true,
+      "renderedRows": 7,
       "pass": true
     },
     {
-      "from": 3,
-      "to": 4,
+      "lo": 3,
+      "hi": 4,
       "characters": 1002,
       "words": 1500,
       "links": 2711,
-      "observed_in_browser": true,
+      "renderedRows": 21,
       "pass": true
     },
     {
-      "from": 3,
-      "to": 5,
+      "lo": 3,
+      "hi": 5,
       "characters": 1473,
       "words": 3100,
       "links": 5696,
-      "observed_in_browser": true,
+      "renderedRows": 35,
       "pass": true
     },
     {
-      "from": 3,
-      "to": 6,
+      "lo": 3,
+      "hi": 6,
       "characters": 1899,
       "words": 4900,
       "links": 9113,
-      "observed_in_browser": true,
+      "renderedRows": 53,
       "pass": true
     },
     {
-      "from": 3,
-      "to": 7,
+      "lo": 3,
+      "hi": 7,
       "characters": 3060,
       "words": 10500,
       "links": 20759,
-      "observed_in_browser": true,
+      "renderedRows": 167,
       "pass": true
     },
     {
-      "from": 4,
-      "to": 4,
+      "lo": 4,
+      "hi": 4,
       "characters": 803,
       "words": 1000,
       "links": 1822,
-      "observed_in_browser": true,
+      "renderedRows": 14,
       "pass": true
     },
     {
-      "from": 4,
-      "to": 5,
+      "lo": 4,
+      "hi": 5,
       "characters": 1376,
       "words": 2600,
       "links": 4807,
-      "observed_in_browser": true,
+      "renderedRows": 28,
       "pass": true
     },
     {
-      "from": 4,
-      "to": 6,
+      "lo": 4,
+      "hi": 6,
       "characters": 1838,
       "words": 4400,
       "links": 8224,
-      "observed_in_browser": true,
+      "renderedRows": 46,
       "pass": true
     },
     {
-      "from": 4,
-      "to": 7,
+      "lo": 4,
+      "hi": 7,
       "characters": 3030,
       "words": 10000,
       "links": 19870,
-      "observed_in_browser": true,
+      "renderedRows": 160,
       "pass": true
     },
     {
-      "from": 5,
-      "to": 5,
+      "lo": 5,
+      "hi": 5,
       "characters": 1130,
       "words": 1600,
       "links": 2985,
-      "observed_in_browser": true,
+      "renderedRows": 14,
       "pass": true
     },
     {
-      "from": 5,
-      "to": 6,
+      "lo": 5,
+      "hi": 6,
       "characters": 1705,
       "words": 3400,
       "links": 6402,
-      "observed_in_browser": true,
+      "renderedRows": 32,
       "pass": true
     },
     {
-      "from": 5,
-      "to": 7,
+      "lo": 5,
+      "hi": 7,
       "characters": 2979,
       "words": 9000,
       "links": 18048,
-      "observed_in_browser": true,
+      "renderedRows": 146,
       "pass": true
     },
     {
-      "from": 6,
-      "to": 6,
+      "lo": 6,
+      "hi": 6,
       "characters": 1342,
       "words": 1800,
       "links": 3417,
-      "observed_in_browser": true,
+      "renderedRows": 18,
       "pass": true
     },
     {
-      "from": 6,
-      "to": 7,
+      "lo": 6,
+      "hi": 7,
       "characters": 2893,
       "words": 7400,
       "links": 15063,
-      "observed_in_browser": true,
+      "renderedRows": 132,
       "pass": true
     },
     {
-      "from": 7,
-      "to": 7,
+      "lo": 7,
+      "hi": 7,
       "characters": 2745,
       "words": 5600,
       "links": 11646,
-      "observed_in_browser": true,
+      "renderedRows": 114,
       "pass": true
     }
   ],
-  "responsive": [
-    {
-      "width": 320,
-      "scrollWidth": 320,
-      "pass": true
-    },
-    {
-      "width": 375,
-      "scrollWidth": 375,
-      "pass": true
-    },
-    {
-      "width": 768,
-      "scrollWidth": 768,
-      "pass": true
-    },
-    {
-      "width": 1280,
-      "scrollWidth": 1280,
-      "pass": true
-    }
+  "checks": [
+    "Anonymous load; 40 cards; no word rows before expansion",
+    "Search 学 passed",
+    "Search 学生 passed",
+    "Search xuéshēng passed",
+    "Search xuesheng passed",
+    "Search student passed",
+    "All three hide/reveal controls passed",
+    "No horizontal overflow at 320px",
+    "No horizontal overflow at 375px",
+    "No horizontal overflow at 768px",
+    "Pagination, language switch, loaded LXGW fallback font passed"
   ],
-  "searches": [
-    "学",
-    "学生",
-    "xuéshēng",
-    "xuesheng",
-    "student"
-  ],
-  "hide_reveal": [
-    "han",
-    "pinyin",
-    "english"
-  ],
-  "pagination_first_rank_page2": 41,
-  "language_switch": "zh-CN then en",
-  "console_errors_observed": [],
-  "http": [
+  "errors": [],
+  "resources": [
     {
-      "path": "index.html",
-      "status": 200,
-      "bytes": 4073,
-      "sha256": "eed37c99df1c58f755e5761c019845cda3f6f1e6757660fc62037ba9e12b45ad"
-    },
-    {
-      "path": "app.js",
-      "status": 200,
-      "bytes": 9051,
-      "sha256": "08e638b556a35dd5e871bec8f858b9658e468a90858fbf617bdf1243ff87f34a"
-    },
-    {
-      "path": "style.css",
-      "status": 200,
-      "bytes": 6346,
-      "sha256": "1d218e2722adf785416904eca4ba3ae7b147835b86dbf4ec1ac308e00e8d9120"
-    },
-    {
-      "path": "assets/lxgw-wenkai-web.woff2",
-      "status": 200,
-      "bytes": 744808,
-      "sha256": "12e4b2d513154eef2784b519c7ce336822c0052d5caa28986e99f0ea6d3a5958"
-    },
-    {
-      "path": "licenses/LXGW-OFL.txt",
-      "status": 200,
-      "bytes": 5171,
-      "sha256": "1a25e35da1031c6c3436fde545bb9cb5aca954e9873afe510c834b8b79bd21a0"
-    },
-    {
-      "path": "licenses/UNICODE-LICENSE.txt",
-      "status": 200,
-      "bytes": 1995,
-      "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
-    },
-    {
-      "path": "data/hsk.json",
-      "status": 200,
-      "bytes": 9467092,
-      "sha256": "524229f5000c066ba8f9f9e07cb143dfae35f080d7f2b90ed3e894671c723b6e"
-    }
-  ],
-  "online_probe": {
-    "status": 404,
-    "url": "https://cecilia495.github.io/hsk-hanzi-tree/"
-  },
-  "github_source_commit": "c3770b09ea0c4a2280b25deb0c1fcd6a1aefe04f",
-  "ci_url": "https://github.com/cecilia495/hsk-hanzi-tree/actions/runs/47089719552",
-  "ci_result": "success",
-  "pages_last_confirmed": "disabled; settings change not verified because browser connection timed out",
-  "data_publication": "withheld pending syllabus redistribution rights",
-  "subpath_http_checks": [
-    {
-      "path": "index",
+      "url": "https://cecilia495.github.io/hsk-hanzi-tree/",
       "status": 200
     },
     {
-      "path": "style.css",
+      "url": "https://cecilia495.github.io/hsk-hanzi-tree/style.css",
       "status": 200
     },
     {
-      "path": "app.js",
+      "url": "https://cecilia495.github.io/hsk-hanzi-tree/app.js",
       "status": 200
     },
     {
-      "path": "data/hsk.json",
+      "url": "https://cecilia495.github.io/hsk-hanzi-tree/data/hsk.json",
       "status": 200
     },
     {
-      "path": "assets/lxgw-wenkai-web.woff2",
-      "status": 200
-    },
-    {
-      "path": "licenses/LXGW-OFL.txt",
-      "status": 200
-    },
-    {
-      "path": "THIRD-PARTY-NOTICES.txt",
+      "url": "https://cecilia495.github.io/hsk-hanzi-tree/assets/lxgw-wenkai-web.woff2",
       "status": 200
     }
   ]

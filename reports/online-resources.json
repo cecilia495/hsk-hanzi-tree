@@ -1,0 +1,58 @@
+[
+  {
+    "path": "index.html",
+    "status": 200,
+    "bytes": 4073,
+    "sha256": "eed37c99df1c58f755e5761c019845cda3f6f1e6757660fc62037ba9e12b45ad",
+    "matchesLocal": true
+  },
+  {
+    "path": "data/hsk.json",
+    "status": 200,
+    "bytes": 9467092,
+    "sha256": "524229f5000c066ba8f9f9e07cb143dfae35f080d7f2b90ed3e894671c723b6e",
+    "matchesLocal": true
+  },
+  {
+    "path": "assets/lxgw-wenkai-web.woff2",
+    "status": 200,
+    "bytes": 744808,
+    "sha256": "12e4b2d513154eef2784b519c7ce336822c0052d5caa28986e99f0ea6d3a5958",
+    "matchesLocal": true
+  },
+  {
+    "path": "licenses/LXGW-OFL.txt",
+    "status": 200,
+    "bytes": 5171,
+    "sha256": "1a25e35da1031c6c3436fde545bb9cb5aca954e9873afe510c834b8b79bd21a0",
+    "matchesLocal": true
+  },
+  {
+    "path": "licenses/UNICODE-LICENSE.txt",
+    "status": 200,
+    "bytes": 1995,
+    "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96",
+    "matchesLocal": true
+  },
+  {
+    "path": "THIRD-PARTY-NOTICES.txt",
+    "status": 200,
+    "bytes": 3830,
+    "sha256": "d7508b0d9424de4c1da08df9fbd4cc5e047d7d76e54ce250cfc2c8473f886a86",
+    "matchesLocal": true
+  },
+  {
+    "path": "app.js",
+    "status": 200,
+    "bytes": 9051,
+    "sha256": "08e638b556a35dd5e871bec8f858b9658e468a90858fbf617bdf1243ff87f34a",
+    "matchesLocal": true
+  },
+  {
+    "path": "style.css",
+    "status": 200,
+    "bytes": 6346,
+    "sha256": "1d218e2722adf785416904eca4ba3ae7b147835b86dbf4ec1ac308e00e8d9120",
+    "matchesLocal": true
+  }
+]
