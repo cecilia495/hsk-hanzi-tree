@@ -1,25 +1,15 @@
-汉字树 Hanzi Tree — 发布准备版
+汉字树 Hanzi Tree
+正式目标：https://cecilia495.github.io/hsk-hanzi-tree/
+源码：https://github.com/cecilia495/hsk-hanzi-tree
 
-独立仓库：https://github.com/cecilia495/hsk-hanzi-tree
-目标 Pages：https://cecilia495.github.io/hsk-hanzi-tree/
-状态：源码已准备；完整大纲数据库再分发权限待确认，目标网址不是已上线声明。
-
-保留原有界面与全部功能。完整数据仅在本地 data/hsk.json，未修改任何词条。
-本地预览：python3 -m http.server 8765，然后打开 http://localhost:8765。
-学习用法：等级下拉框联动筛选；全部重置等级；搜索字词、拼音和英文；每页40字；
-展开词表按需渲染；三类显示开关与单项揭示；中英文界面切换。
-
-字体：本机 KaiTi/楷体优先；拼音 STKaiti/华文楷体优先；缺字或未安装时使用
-随网站托管的霞鹜文楷网页子集。全部3088字和拼音声调已检查，无缺字。
-完整 OFL 与 Unicode 许可位于 licenses/，来源说明见 THIRD-PARTY-NOTICES.txt。
-原含中易字体的HTML已经移出网站目录，保留在相邻 private-source-archive 本地档案。
-旧本地Git历史和旧交付包不能上传；公开仓库只使用本次清理后的文件清单。
-
-验证：python3 scripts/validate.py（标准库）。
-公开构建：python3 scripts/build.py，缺少基础大纲授权证据时主动终止。
-仅本地QA：python3 scripts/build.py --local-preview，不代表允许公开部署。
-浏览器测试：npm install --no-save playwright；本机安装Chrome；启动服务器后
-node scripts/browser-test.cjs。可设置BASE_URL测试/hsk-hanzi-tree/子路径及将来的正式网址。
-
-数据升级按词条id编辑，不合并同形词；修改后须审查差异并更新受审版本的哈希基线。
-本次V27的SHA-256保持524229f5000c066ba8f9f9e07cb143dfae35f080d7f2b90ed3e894671c723b6e。
+3088汉字、11000词条、21560关联，完整保留V27数据。无登录、无后台、无AI API。
+范围下拉框联动；7–9合并等级；全部重置等级；搜索汉字、词语、拼音与英文；
+每页40字；展开词表按需生成；显示开关与单项揭示；中英文切换。
+本地使用：python3 -m http.server 8765，然后打开http://localhost:8765。
+检查数据：python3 scripts/validate.py。构建：python3 scripts/build.py。
+字体：设备KaiTi优先、拼音STKaiti优先，OFL霞鹜文楷网页子集备用。
+数据、来源声明、Unicode许可与OFL许可证均随构建发布。
+使用者已明确批准公开发布；第三方数据许可证据状态详见THIRD-PARTY-NOTICES.txt，
+该批准不被描述为已取得CTI专项许可。英文释义非官方译文。
+修改数据须按id审校，不合并同形词；原V27哈希校验会阻止未审查的数据变更。
+旧含中易字体的原HTML和旧Git历史不上传。

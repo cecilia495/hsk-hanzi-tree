@@ -1,7 +1,6 @@
 .DS_Store
 node_modules/
 _site/
-data/
 originals/
 private-source-archive/
 reports/*.png

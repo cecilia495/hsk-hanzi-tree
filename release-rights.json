@@ -1,8 +1,10 @@
 {
-  "syllabus_database_redistribution": false,
-  "syllabus_evidence": "",
+  "syllabus_database_redistribution": null,
+  "syllabus_evidence": "No CTI-specific redistribution license document supplied; official source and its restrictions disclosed in THIRD-PARTY-NOTICES.txt.",
   "original_glosses_owner_confirmed": true,
   "original_glosses_evidence": "User confirmed original authorship and authorized this project on 2026-12-03.",
   "font_license": "licenses/LXGW-OFL.txt",
-  "status": "blocked_pending_syllabus_database_rights"
+  "status": "publisher_approved_with_source_rights_uncertainty_disclosed",
+  "publisher_release_approved": true,
+  "publisher_release_evidence": "2026-12-03: User explicitly confirmed and approved public upload of all data, GitHub Pages deployment, and requested truthful attribution. This is publisher authorization, not a CTI license document."
 }

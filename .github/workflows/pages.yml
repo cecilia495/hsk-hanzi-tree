@@ -1,6 +1,9 @@
 name: Publish Hanzi Tree
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["index.html", "style.css", "app.js", "data/**", "assets/**", "licenses/**", "THIRD-PARTY-NOTICES.txt", "release-rights.json", "scripts/build.py", "scripts/validate.py", ".github/workflows/pages.yml"]
 permissions:
   contents: read
 concurrency:

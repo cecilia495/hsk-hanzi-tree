@@ -1,7 +1,11 @@
-# Hanzi Tree · 汉字树
+# 汉字树 · Hanzi Tree
 
-Static teaching website source. **Vocabulary publication is on hold pending rights clearance for redistribution of the complete official syllabus database.** No vocabulary dataset or old embedded proprietary font is included in this repository.
+Learn Chinese Characters through Vocabulary.
 
-See [usage](README.txt), [deployment](DEPLOY.txt), and [sources and licenses](THIRD-PARTY-NOTICES.txt). The local full dataset is preserved unchanged. The OFL-licensed LXGW WenKai fallback covers all 3,088 characters and pinyin symbols.
+Website: https://cecilia495.github.io/hsk-hanzi-tree/
 
-Planned address: https://cecilia495.github.io/hsk-hanzi-tree/ — not yet a live learning website.
+3,088 characters · 11,000 entries · 21,560 associations. Static, free to access, no login. Data, translations, pinyin, POS and original ranks preserved from V27.
+
+[Usage](README.txt) · [Deployment](DEPLOY.txt) · [Sources and rights evidence](THIRD-PARTY-NOTICES.txt)
+
+Public deployment is explicitly approved by the publisher. No CTI-specific redistribution license document was supplied; that limitation is disclosed separately from publisher approval. This is an independent, unofficial teaching tool. English glosses are not official translations. Fonts are local KaiTi/STKaiti with an OFL-licensed LXGW WenKai fallback.

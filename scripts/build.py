@@ -4,8 +4,8 @@ from pathlib import Path
 r=Path(__file__).resolve().parents[1]
 rights=json.loads((r/'release-rights.json').read_text())
 if '--local-preview' not in sys.argv:
- if rights.get('syllabus_database_redistribution') is not True or not rights.get('syllabus_evidence','').strip():
-  raise SystemExit('PUBLIC RELEASE BLOCKED: syllabus database redistribution evidence is missing. No artifact created.')
+ if rights.get('publisher_release_approved') is not True or not rights.get('publisher_release_evidence','').strip():
+  raise SystemExit('PUBLIC RELEASE BLOCKED: publisher approval is missing.')
  if rights.get('original_glosses_owner_confirmed') is not True:raise SystemExit('Missing gloss rights confirmation')
 subprocess.run([sys.executable,str(r/'scripts/validate.py')],check=True)
 out=r/'_site'

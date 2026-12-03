@@ -15,4 +15,4 @@ jobs:
           test -s assets/lxgw-wenkai-web.woff2
           test ! -e assets/hsk-kaiti.ttf
           test ! -d originals
-          python3 -c 'import json; r=json.load(open("release-rights.json")); assert r["syllabus_database_redistribution"] or not __import__("pathlib").Path("data/hsk.json").exists()'
+          python3 scripts/validate.py
