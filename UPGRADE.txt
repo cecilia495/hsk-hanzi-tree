@@ -1,0 +1,45 @@
+Hanzi Tree V6 增量升级（待确认预览）
+基线提交：566a2cf2b80ec568c2d6e0b6c6413b8c2c5325a9
+分支：codex/hanzi-tree-v6-upgrade
+本次不更新 main 或正式 GitHub Pages；保持中文伴及 chinese 仓库不变。
+
+使用方法
+顶部五模块：汉字、字音、字形、部件、练习。所有模块共用 HSK 起止范围。
+字音搜索：输入行、qing、qīng、qing1、lü、lv4 或 lu:4。u 和 ü 不混合。
+展开某一字音只显示该读音 word_ids 对应词汇；轻声标为词内来源候选，
+一／不的变调归本调并在词内标注，儿化后缀不作为独立同音组。
+汉字详情底部提供读音、形近组、部件和部首入口。
+部件页面下拉切换共同部件候选、参考部首和参考笔画数；不提供无来源笔顺/结构。
+练习为71道精选试用题，支持三种题型与5–10题一轮，范围过窄不足5题时提示调整。
+干扰字可来自结束等级及此前已学等级；反馈例词可能超纲，不作为新词学习目标。
+错题和进度仅保存在当前浏览器，可清空；不上传个人数据。
+
+新增数据与来源
+派生数据来自使用者提供的 HanziTree_Upgrade_Package.zip（V6）。
+原始V27词表是词语、拼音、英文和词性显示的唯一真源，保持原字节与SHA256。
+附件词表逐项核对无差异，汉字索引完全一致；所有manifest文件哈希验证通过。
+派生索引按原文件导入 data/upgrade，不公开完整候选题库或审校底稿。
+形近组277、共同部件候选96、参考部首208、试用题71。
+形近提示英文是界面辅助翻译；没有将共同部件推断为声旁或字源分析。
+原数据来源、第三方许可缺项和发布者确认均原样保留，见THIRD-PARTY-NOTICES.txt。
+新派生候选没有被宣称为官方审定内容；独立词典审校和真实课堂验证仍未完成。
+新增字体为同一已固定版本的OFL霞鹜文楷网页子集，补充83个部首/部件字符，
+保留原字体文件，沿用 licenses/LXGW-OFL.txt，不增加非开源字体。
+
+预览与检查
+运行 python3 scripts/build.py --local-preview（需要 Node.js）。
+在 _site 上启动静态HTTP服务器即可预览；不可通过 file:// 直接打开。
+python3 scripts/validate.py
+node scripts/validate-upgrade.cjs
+BASE_URL=http://127.0.0.1:8770/hsk-hanzi-tree/ node scripts/browser-test.cjs
+BASE_URL=http://127.0.0.1:8770/hsk-hanzi-tree/ node scripts/upgrade-browser-test.cjs
+浏览器测试需要 playwright 和 Chrome。无生产运行依赖。
+附件原版 node validate.mjs 已在本地升级包目录执行，未将完整候选题库复制至网站。
+GitHub分支CI提供仅构建的预览artifact，不部署；Pages的build只允许main。
+
+回滚
+确认前无需回滚：正式站仍是基线。
+确认合并后若需回滚：对升级合并提交执行 git revert（保留后续历史），将回滚PR合入main，
+由原Pages工作流重新部署；若后续没有其他改动，回滚后的前端/数据应与基线提交一致。
+不要强推main、不要删除原始数据、不要从旧含中易字体的本地历史部署。
+浏览器本机错题键为 hanzi-tree-pilot-v1；旧版网站忽略此键。

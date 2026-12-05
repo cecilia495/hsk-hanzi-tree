@@ -1,0 +1,29 @@
+V6 connection data / V6 关联数据说明
+
+Derived indexes supplied by the project owner in HanziTree_Upgrade_Package.zip (V6).
+The original V27 vocabulary remains unchanged and is the sole display source for
+words, pinyin, English glosses and part-of-speech abbreviations.
+
+Pronunciation alignment is based on the supplied source and reference rules, not
+independent dictionary review. Word-context neutral readings are marked as candidates;
+一/不 surface tone changes are linked to their base readings; erhua r is a suffix.
+277 similar-shape groups and 96 visible-component families are teaching candidates.
+208 radical groups and stroke counts follow the supplied first Unihan references.
+Components are not automatically classified as semantic or phonetic components.
+No unsupported structure or stroke-order data is displayed.
+
+Only 71 selected classroom-pilot questions are included. The complete candidate
+question bank and review working files are excluded. Feedback may cite vocabulary
+outside the selected target level. Independent expert and classroom review is pending.
+Shape comparison labels have English interface translations; V27 glosses are untouched.
+
+The original source, rights-evidence limitations and publisher record remain in
+THIRD-PARTY-NOTICES.txt; this upgrade does not assert new CTI permission or endorsement.
+The additional web-only font subset contains 83 radical/component characters from the
+same pinned LXGW WenKai source; licenses/LXGW-OFL.txt applies. The original font is intact.
+
+新增索引来自项目所有者提供的V6升级包；原V27词汇原样保留。
+字音为规则和来源对齐结果；形近、共同部件及轻声候选并非独立词典审定。
+部首和参考笔画沿用Unihan参考，不展示无来源结构或笔顺。
+仅开放71道精选试用题；完整候选题库、审校底稿未发布。仍待专家及真实课堂验证。
+保留原来源与授权证据缺项，不宣称官方背书；OFL字体许可随附。

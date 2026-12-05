@@ -1,0 +1,204 @@
+{
+  "status": "passed",
+  "ranges": [
+    {
+      "start": 1,
+      "end": 1,
+      "words": 300,
+      "visible_characters": 248,
+      "pilot_questions": 15
+    },
+    {
+      "start": 1,
+      "end": 2,
+      "words": 500,
+      "visible_characters": 371,
+      "pilot_questions": 32
+    },
+    {
+      "start": 1,
+      "end": 3,
+      "words": 1000,
+      "visible_characters": 655,
+      "pilot_questions": 63
+    },
+    {
+      "start": 1,
+      "end": 4,
+      "words": 2000,
+      "visible_characters": 1096,
+      "pilot_questions": 69
+    },
+    {
+      "start": 1,
+      "end": 5,
+      "words": 3600,
+      "visible_characters": 1527,
+      "pilot_questions": 70
+    },
+    {
+      "start": 1,
+      "end": 6,
+      "words": 5400,
+      "visible_characters": 1940,
+      "pilot_questions": 71
+    },
+    {
+      "start": 1,
+      "end": "7-9",
+      "words": 11000,
+      "visible_characters": 3088,
+      "pilot_questions": 71
+    },
+    {
+      "start": 2,
+      "end": 2,
+      "words": 200,
+      "visible_characters": 200,
+      "pilot_questions": 12
+    },
+    {
+      "start": 2,
+      "end": 3,
+      "words": 700,
+      "visible_characters": 565,
+      "pilot_questions": 37
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "words": 1700,
+      "visible_characters": 1048,
+      "pilot_questions": 38
+    },
+    {
+      "start": 2,
+      "end": 5,
+      "words": 3300,
+      "visible_characters": 1498,
+      "pilot_questions": 39
+    },
+    {
+      "start": 2,
+      "end": 6,
+      "words": 5100,
+      "visible_characters": 1918,
+      "pilot_questions": 39
+    },
+    {
+      "start": 2,
+      "end": "7-9",
+      "words": 10700,
+      "visible_characters": 3071,
+      "pilot_questions": 39
+    },
+    {
+      "start": 3,
+      "end": 3,
+      "words": 500,
+      "visible_characters": 480,
+      "pilot_questions": 25
+    },
+    {
+      "start": 3,
+      "end": 4,
+      "words": 1500,
+      "visible_characters": 1002,
+      "pilot_questions": 25
+    },
+    {
+      "start": 3,
+      "end": 5,
+      "words": 3100,
+      "visible_characters": 1473,
+      "pilot_questions": 26
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "words": 4900,
+      "visible_characters": 1899,
+      "pilot_questions": 26
+    },
+    {
+      "start": 3,
+      "end": "7-9",
+      "words": 10500,
+      "visible_characters": 3060,
+      "pilot_questions": 26
+    },
+    {
+      "start": 4,
+      "end": 4,
+      "words": 1000,
+      "visible_characters": 803,
+      "pilot_questions": 0
+    },
+    {
+      "start": 4,
+      "end": 5,
+      "words": 2600,
+      "visible_characters": 1376,
+      "pilot_questions": 0
+    },
+    {
+      "start": 4,
+      "end": 6,
+      "words": 4400,
+      "visible_characters": 1838,
+      "pilot_questions": 0
+    },
+    {
+      "start": 4,
+      "end": "7-9",
+      "words": 10000,
+      "visible_characters": 3030,
+      "pilot_questions": 0
+    },
+    {
+      "start": 5,
+      "end": 5,
+      "words": 1600,
+      "visible_characters": 1130,
+      "pilot_questions": 0
+    },
+    {
+      "start": 5,
+      "end": 6,
+      "words": 3400,
+      "visible_characters": 1705,
+      "pilot_questions": 0
+    },
+    {
+      "start": 5,
+      "end": "7-9",
+      "words": 9000,
+      "visible_characters": 2979,
+      "pilot_questions": 0
+    },
+    {
+      "start": 6,
+      "end": 6,
+      "words": 1800,
+      "visible_characters": 1342,
+      "pilot_questions": 0
+    },
+    {
+      "start": 6,
+      "end": "7-9",
+      "words": 7400,
+      "visible_characters": 2893,
+      "pilot_questions": 0
+    },
+    {
+      "start": "7-9",
+      "end": "7-9",
+      "words": 5600,
+      "visible_characters": 2745,
+      "pilot_questions": 0
+    }
+  ],
+  "word_count": 11000,
+  "character_count": 3088,
+  "question_count": 13816
+}

@@ -1,0 +1,2832 @@
+[
+  {
+    "characters": [
+      "人",
+      "入",
+      "八"
+    ],
+    "tip_zh": "撇捺位置",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S003",
+    "frequency_sum": 166
+  },
+  {
+    "characters": [
+      "子",
+      "了"
+    ],
+    "tip_zh": "横画有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S041",
+    "frequency_sum": 145
+  },
+  {
+    "characters": [
+      "大",
+      "太",
+      "犬"
+    ],
+    "tip_zh": "点的位置",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S010",
+    "frequency_sum": 95
+  },
+  {
+    "characters": [
+      "情",
+      "清",
+      "请",
+      "睛",
+      "晴"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S007",
+    "frequency_sum": 87
+  },
+  {
+    "characters": [
+      "自",
+      "白",
+      "百"
+    ],
+    "tip_zh": "内部与顶部笔画",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S012",
+    "frequency_sum": 85
+  },
+  {
+    "characters": [
+      "无",
+      "元"
+    ],
+    "tip_zh": "末笔不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S221",
+    "frequency_sum": 79
+  },
+  {
+    "characters": [
+      "于",
+      "干",
+      "千"
+    ],
+    "tip_zh": "笔画方向",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S014",
+    "frequency_sum": 78
+  },
+  {
+    "characters": [
+      "意",
+      "音"
+    ],
+    "tip_zh": "下部有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S134",
+    "frequency_sum": 77
+  },
+  {
+    "characters": [
+      "手",
+      "毛"
+    ],
+    "tip_zh": "末笔方向",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S045",
+    "frequency_sum": 73
+  },
+  {
+    "characters": [
+      "力",
+      "刀"
+    ],
+    "tip_zh": "撇画位置",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S040",
+    "frequency_sum": 72
+  },
+  {
+    "characters": [
+      "日",
+      "目"
+    ],
+    "tip_zh": "内部横画",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S004",
+    "frequency_sum": 66
+  },
+  {
+    "characters": [
+      "用",
+      "月"
+    ],
+    "tip_zh": "内部竖画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S069",
+    "frequency_sum": 66
+  },
+  {
+    "characters": [
+      "体",
+      "休"
+    ],
+    "tip_zh": "右侧部件",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S016",
+    "frequency_sum": 64
+  },
+  {
+    "characters": [
+      "天",
+      "夫"
+    ],
+    "tip_zh": "横画与撇的位置",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S015",
+    "frequency_sum": 61
+  },
+  {
+    "characters": [
+      "理",
+      "埋"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S140",
+    "frequency_sum": 61
+  },
+  {
+    "characters": [
+      "重",
+      "童"
+    ],
+    "tip_zh": "顶部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S139",
+    "frequency_sum": 58
+  },
+  {
+    "characters": [
+      "同",
+      "周"
+    ],
+    "tip_zh": "框内不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S070",
+    "frequency_sum": 56
+  },
+  {
+    "characters": [
+      "理",
+      "狸"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S142",
+    "frequency_sum": 55
+  },
+  {
+    "characters": [
+      "开",
+      "井"
+    ],
+    "tip_zh": "竖撇方向",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S049",
+    "frequency_sum": 54
+  },
+  {
+    "characters": [
+      "特",
+      "持",
+      "待"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S022",
+    "frequency_sum": 52
+  },
+  {
+    "characters": [
+      "本",
+      "术",
+      "木"
+    ],
+    "tip_zh": "附加笔画",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S009",
+    "frequency_sum": 50
+  },
+  {
+    "characters": [
+      "于",
+      "亏"
+    ],
+    "tip_zh": "末笔不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S083",
+    "frequency_sum": 50
+  },
+  {
+    "characters": [
+      "间",
+      "闻",
+      "闲",
+      "闭"
+    ],
+    "tip_zh": "门内部分",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S025",
+    "frequency_sum": 49
+  },
+  {
+    "characters": [
+      "合",
+      "舍"
+    ],
+    "tip_zh": "内部笔画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S239",
+    "frequency_sum": 49
+  },
+  {
+    "characters": [
+      "车",
+      "东"
+    ],
+    "tip_zh": "笔画方向",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S059",
+    "frequency_sum": 48
+  },
+  {
+    "characters": [
+      "路",
+      "露"
+    ],
+    "tip_zh": "顶部有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S228",
+    "frequency_sum": 48
+  },
+  {
+    "characters": [
+      "合",
+      "谷"
+    ],
+    "tip_zh": "内部笔画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S238",
+    "frequency_sum": 47
+  },
+  {
+    "characters": [
+      "主",
+      "王",
+      "玉"
+    ],
+    "tip_zh": "点的位置",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S013",
+    "frequency_sum": 46
+  },
+  {
+    "characters": [
+      "正",
+      "止"
+    ],
+    "tip_zh": "顶部横画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S043",
+    "frequency_sum": 46
+  },
+  {
+    "characters": [
+      "名",
+      "各"
+    ],
+    "tip_zh": "顶部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S227",
+    "frequency_sum": 46
+  },
+  {
+    "characters": [
+      "会",
+      "绘"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S246",
+    "frequency_sum": 46
+  },
+  {
+    "characters": [
+      "运",
+      "远"
+    ],
+    "tip_zh": "内部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S222",
+    "frequency_sum": 45
+  },
+  {
+    "characters": [
+      "间",
+      "问"
+    ],
+    "tip_zh": "门内部分",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S037",
+    "frequency_sum": 44
+  },
+  {
+    "characters": [
+      "容",
+      "客"
+    ],
+    "tip_zh": "下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S230",
+    "frequency_sum": 44
+  },
+  {
+    "characters": [
+      "风",
+      "凤"
+    ],
+    "tip_zh": "框内不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S052",
+    "frequency_sum": 42
+  },
+  {
+    "characters": [
+      "告",
+      "造"
+    ],
+    "tip_zh": "外部有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S225",
+    "frequency_sum": 42
+  },
+  {
+    "characters": [
+      "路",
+      "略"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S229",
+    "frequency_sum": 42
+  },
+  {
+    "characters": [
+      "见",
+      "贝"
+    ],
+    "tip_zh": "末笔不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S073",
+    "frequency_sum": 41
+  },
+  {
+    "characters": [
+      "反",
+      "友"
+    ],
+    "tip_zh": "上部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S048",
+    "frequency_sum": 39
+  },
+  {
+    "characters": [
+      "直",
+      "真"
+    ],
+    "tip_zh": "下部笔画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S076",
+    "frequency_sum": 39
+  },
+  {
+    "characters": [
+      "消",
+      "销",
+      "稍",
+      "俏",
+      "梢"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S115",
+    "frequency_sum": 39
+  },
+  {
+    "characters": [
+      "电",
+      "申"
+    ],
+    "tip_zh": "末笔不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S056",
+    "frequency_sum": 38
+  },
+  {
+    "characters": [
+      "管",
+      "官",
+      "馆"
+    ],
+    "tip_zh": "外部或左侧部件",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S080",
+    "frequency_sum": 38
+  },
+  {
+    "characters": [
+      "义",
+      "议",
+      "仪"
+    ],
+    "tip_zh": "左旁有无或不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S144",
+    "frequency_sum": 37
+  },
+  {
+    "characters": [
+      "向",
+      "尚"
+    ],
+    "tip_zh": "顶部笔画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S071",
+    "frequency_sum": 35
+  },
+  {
+    "characters": [
+      "火",
+      "灭"
+    ],
+    "tip_zh": "横画有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S147",
+    "frequency_sum": 35
+  },
+  {
+    "characters": [
+      "目",
+      "且"
+    ],
+    "tip_zh": "底部横画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S074",
+    "frequency_sum": 34
+  },
+  {
+    "characters": [
+      "形",
+      "型"
+    ],
+    "tip_zh": "右侧及下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S168",
+    "frequency_sum": 34
+  },
+  {
+    "characters": [
+      "战",
+      "占",
+      "站"
+    ],
+    "tip_zh": "部件",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S036",
+    "frequency_sum": 33
+  },
+  {
+    "characters": [
+      "乐",
+      "东"
+    ],
+    "tip_zh": "上部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S060",
+    "frequency_sum": 33
+  },
+  {
+    "characters": [
+      "失",
+      "矢"
+    ],
+    "tip_zh": "顶部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S063",
+    "frequency_sum": 33
+  },
+  {
+    "characters": [
+      "直",
+      "置"
+    ],
+    "tip_zh": "顶部有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S177",
+    "frequency_sum": 33
+  },
+  {
+    "characters": [
+      "客",
+      "额"
+    ],
+    "tip_zh": "右部有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S231",
+    "frequency_sum": 32
+  },
+  {
+    "characters": [
+      "海",
+      "悔",
+      "梅"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S131",
+    "frequency_sum": 31
+  },
+  {
+    "characters": [
+      "记",
+      "纪"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S155",
+    "frequency_sum": 31
+  },
+  {
+    "characters": [
+      "切",
+      "初"
+    ],
+    "tip_zh": "部件",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S023",
+    "frequency_sum": 30
+  },
+  {
+    "characters": [
+      "受",
+      "授"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S127",
+    "frequency_sum": 30
+  },
+  {
+    "characters": [
+      "住",
+      "注",
+      "驻",
+      "柱"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S035",
+    "frequency_sum": 29
+  },
+  {
+    "characters": [
+      "示",
+      "未"
+    ],
+    "tip_zh": "横画及下部",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S084",
+    "frequency_sum": 29
+  },
+  {
+    "characters": [
+      "组",
+      "阻",
+      "祖",
+      "租"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S089",
+    "frequency_sum": 29
+  },
+  {
+    "characters": [
+      "职",
+      "积"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S186",
+    "frequency_sum": 29
+  },
+  {
+    "characters": [
+      "向",
+      "句"
+    ],
+    "tip_zh": "外框形状",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S072",
+    "frequency_sum": 28
+  },
+  {
+    "characters": [
+      "干",
+      "汗"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S165",
+    "frequency_sum": 28
+  },
+  {
+    "characters": [
+      "区",
+      "凶"
+    ],
+    "tip_zh": "框内笔画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S051",
+    "frequency_sum": 27
+  },
+  {
+    "characters": [
+      "果",
+      "里"
+    ],
+    "tip_zh": "下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S057",
+    "frequency_sum": 27
+  },
+  {
+    "characters": [
+      "安",
+      "妄"
+    ],
+    "tip_zh": "顶部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S214",
+    "frequency_sum": 26
+  },
+  {
+    "characters": [
+      "士",
+      "土"
+    ],
+    "tip_zh": "横画长短",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S002",
+    "frequency_sum": 25
+  },
+  {
+    "characters": [
+      "在",
+      "左"
+    ],
+    "tip_zh": "下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S047",
+    "frequency_sum": 24
+  },
+  {
+    "characters": [
+      "由",
+      "申",
+      "田",
+      "甲"
+    ],
+    "tip_zh": "竖画位置",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S055",
+    "frequency_sum": 24
+  },
+  {
+    "characters": [
+      "富",
+      "幅",
+      "福"
+    ],
+    "tip_zh": "外部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S088",
+    "frequency_sum": 24
+  },
+  {
+    "characters": [
+      "错",
+      "借",
+      "措"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S120",
+    "frequency_sum": 24
+  },
+  {
+    "characters": [
+      "容",
+      "溶"
+    ],
+    "tip_zh": "左旁有无或不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S232",
+    "frequency_sum": 24
+  },
+  {
+    "characters": [
+      "防",
+      "访",
+      "纺"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S151",
+    "frequency_sum": 23
+  },
+  {
+    "characters": [
+      "识",
+      "织"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S185",
+    "frequency_sum": 23
+  },
+  {
+    "characters": [
+      "次",
+      "吹"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S253",
+    "frequency_sum": 23
+  },
+  {
+    "characters": [
+      "区",
+      "匹"
+    ],
+    "tip_zh": "框内不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S255",
+    "frequency_sum": 23
+  },
+  {
+    "characters": [
+      "历",
+      "厉"
+    ],
+    "tip_zh": "内部部件",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S024",
+    "frequency_sum": 22
+  },
+  {
+    "characters": [
+      "密",
+      "蜜"
+    ],
+    "tip_zh": "下部部件",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S027",
+    "frequency_sum": 22
+  },
+  {
+    "characters": [
+      "跑",
+      "抱",
+      "泡",
+      "炮"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S032",
+    "frequency_sum": 22
+  },
+  {
+    "characters": [
+      "活",
+      "阔"
+    ],
+    "tip_zh": "外框不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S101",
+    "frequency_sum": 22
+  },
+  {
+    "characters": [
+      "险",
+      "检",
+      "俭",
+      "捡"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S247",
+    "frequency_sum": 22
+  },
+  {
+    "characters": [
+      "折",
+      "拆"
+    ],
+    "tip_zh": "右侧点画",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S019",
+    "frequency_sum": 21
+  },
+  {
+    "characters": [
+      "问",
+      "闪"
+    ],
+    "tip_zh": "门内不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S104",
+    "frequency_sum": 21
+  },
+  {
+    "characters": [
+      "幕",
+      "墓",
+      "慕",
+      "募",
+      "暮"
+    ],
+    "tip_zh": "下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S112",
+    "frequency_sum": 21
+  },
+  {
+    "characters": [
+      "谈",
+      "淡"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S146",
+    "frequency_sum": 21
+  },
+  {
+    "characters": [
+      "就",
+      "尤"
+    ],
+    "tip_zh": "左部有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S198",
+    "frequency_sum": 21
+  },
+  {
+    "characters": [
+      "限",
+      "陷"
+    ],
+    "tip_zh": "右侧不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S099",
+    "frequency_sum": 20
+  },
+  {
+    "characters": [
+      "境",
+      "镜"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S136",
+    "frequency_sum": 20
+  },
+  {
+    "characters": [
+      "惊",
+      "京"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S196",
+    "frequency_sum": 20
+  },
+  {
+    "characters": [
+      "惊",
+      "鲸"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S197",
+    "frequency_sum": 20
+  },
+  {
+    "characters": [
+      "字",
+      "宇"
+    ],
+    "tip_zh": "下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S210",
+    "frequency_sum": 20
+  },
+  {
+    "characters": [
+      "免",
+      "兔"
+    ],
+    "tip_zh": "末笔点画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S038",
+    "frequency_sum": 19
+  },
+  {
+    "characters": [
+      "折",
+      "祈"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S086",
+    "frequency_sum": 19
+  },
+  {
+    "characters": [
+      "闻",
+      "闷"
+    ],
+    "tip_zh": "门内不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S105",
+    "frequency_sum": 19
+  },
+  {
+    "characters": [
+      "忙",
+      "忘"
+    ],
+    "tip_zh": "心的位置",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S154",
+    "frequency_sum": 19
+  },
+  {
+    "characters": [
+      "裁",
+      "载",
+      "栽"
+    ],
+    "tip_zh": "内部部件",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S169",
+    "frequency_sum": 19
+  },
+  {
+    "characters": [
+      "优",
+      "忧"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S200",
+    "frequency_sum": 19
+  },
+  {
+    "characters": [
+      "完",
+      "玩"
+    ],
+    "tip_zh": "结构不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S218",
+    "frequency_sum": 19
+  },
+  {
+    "characters": [
+      "由",
+      "申",
+      "甲"
+    ],
+    "tip_zh": "竖画出头位置",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S054",
+    "frequency_sum": 18
+  },
+  {
+    "characters": [
+      "具",
+      "且"
+    ],
+    "tip_zh": "下部笔画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S075",
+    "frequency_sum": 18
+  },
+  {
+    "characters": [
+      "优",
+      "扰"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S199",
+    "frequency_sum": 18
+  },
+  {
+    "characters": [
+      "案",
+      "按"
+    ],
+    "tip_zh": "结构不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S215",
+    "frequency_sum": 18
+  },
+  {
+    "characters": [
+      "园",
+      "圆"
+    ],
+    "tip_zh": "框内不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S220",
+    "frequency_sum": 18
+  },
+  {
+    "characters": [
+      "连",
+      "莲"
+    ],
+    "tip_zh": "顶部有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S223",
+    "frequency_sum": 18
+  },
+  {
+    "characters": [
+      "牌",
+      "碑",
+      "脾"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S263",
+    "frequency_sum": 18
+  },
+  {
+    "characters": [
+      "才",
+      "牙"
+    ],
+    "tip_zh": "笔画位置",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S061",
+    "frequency_sum": 17
+  },
+  {
+    "characters": [
+      "议",
+      "蚁"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S145",
+    "frequency_sum": 17
+  },
+  {
+    "characters": [
+      "值",
+      "植",
+      "殖"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S176",
+    "frequency_sum": 17
+  },
+  {
+    "characters": [
+      "验",
+      "脸"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S248",
+    "frequency_sum": 17
+  },
+  {
+    "characters": [
+      "石",
+      "右"
+    ],
+    "tip_zh": "首笔和撇的位置",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S046",
+    "frequency_sum": 16
+  },
+  {
+    "characters": [
+      "具",
+      "俱"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S077",
+    "frequency_sum": 16
+  },
+  {
+    "characters": [
+      "非",
+      "匪"
+    ],
+    "tip_zh": "外框有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S261",
+    "frequency_sum": 16
+  },
+  {
+    "characters": [
+      "烧",
+      "绕",
+      "晓",
+      "浇"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S034",
+    "frequency_sum": 15
+  },
+  {
+    "characters": [
+      "古",
+      "舌"
+    ],
+    "tip_zh": "顶部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S050",
+    "frequency_sum": 15
+  },
+  {
+    "characters": [
+      "责",
+      "青"
+    ],
+    "tip_zh": "下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S079",
+    "frequency_sum": 15
+  },
+  {
+    "characters": [
+      "课",
+      "裸"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S092",
+    "frequency_sum": 15
+  },
+  {
+    "characters": [
+      "暖",
+      "缓"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S126",
+    "frequency_sum": 15
+  },
+  {
+    "characters": [
+      "幸",
+      "辛"
+    ],
+    "tip_zh": "内部笔画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S137",
+    "frequency_sum": 15
+  },
+  {
+    "characters": [
+      "订",
+      "钉",
+      "盯"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S157",
+    "frequency_sum": 15
+  },
+  {
+    "characters": [
+      "裁",
+      "截"
+    ],
+    "tip_zh": "内部部件",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S171",
+    "frequency_sum": 15
+  },
+  {
+    "characters": [
+      "险",
+      "脸"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S251",
+    "frequency_sum": 15
+  },
+  {
+    "characters": [
+      "欢",
+      "欠"
+    ],
+    "tip_zh": "左部有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S252",
+    "frequency_sum": 15
+  },
+  {
+    "characters": [
+      "恶",
+      "亚"
+    ],
+    "tip_zh": "下部有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S274",
+    "frequency_sum": 15
+  },
+  {
+    "characters": [
+      "严",
+      "亚"
+    ],
+    "tip_zh": "撇画有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S275",
+    "frequency_sum": 15
+  },
+  {
+    "characters": [
+      "未",
+      "末"
+    ],
+    "tip_zh": "横画长短",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S001",
+    "frequency_sum": 14
+  },
+  {
+    "characters": [
+      "练",
+      "炼"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S021",
+    "frequency_sum": 14
+  },
+  {
+    "characters": [
+      "马",
+      "乌"
+    ],
+    "tip_zh": "内部笔画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S082",
+    "frequency_sum": 14
+  },
+  {
+    "characters": [
+      "衰",
+      "衷",
+      "哀"
+    ],
+    "tip_zh": "中间结构",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S090",
+    "frequency_sum": 14
+  },
+  {
+    "characters": [
+      "根",
+      "跟"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S098",
+    "frequency_sum": 14
+  },
+  {
+    "characters": [
+      "俗",
+      "欲"
+    ],
+    "tip_zh": "部件不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S235",
+    "frequency_sum": 14
+  },
+  {
+    "characters": [
+      "酒",
+      "洒"
+    ],
+    "tip_zh": "右侧部件",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S020",
+    "frequency_sum": 13
+  },
+  {
+    "characters": [
+      "培",
+      "倍",
+      "陪",
+      "赔"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S030",
+    "frequency_sum": 13
+  },
+  {
+    "characters": [
+      "即",
+      "既"
+    ],
+    "tip_zh": "右侧不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S081",
+    "frequency_sum": 13
+  },
+  {
+    "characters": [
+      "闷",
+      "闹"
+    ],
+    "tip_zh": "门内不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S103",
+    "frequency_sum": 13
+  },
+  {
+    "characters": [
+      "幸",
+      "羊"
+    ],
+    "tip_zh": "横竖位置",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S138",
+    "frequency_sum": 13
+  },
+  {
+    "characters": [
+      "都",
+      "堵",
+      "赌",
+      "睹"
+    ],
+    "tip_zh": "部件不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S179",
+    "frequency_sum": 13
+  },
+  {
+    "characters": [
+      "透",
+      "诱"
+    ],
+    "tip_zh": "外部或左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S190",
+    "frequency_sum": 13
+  },
+  {
+    "characters": [
+      "守",
+      "寸"
+    ],
+    "tip_zh": "顶部有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S212",
+    "frequency_sum": 13
+  },
+  {
+    "characters": [
+      "辩",
+      "辨",
+      "瓣",
+      "辫"
+    ],
+    "tip_zh": "中间部件",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S008",
+    "frequency_sum": 12
+  },
+  {
+    "characters": [
+      "里",
+      "厘"
+    ],
+    "tip_zh": "外部部件",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S141",
+    "frequency_sum": 12
+  },
+  {
+    "characters": [
+      "仿",
+      "访"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S153",
+    "frequency_sum": 12
+  },
+  {
+    "characters": [
+      "核",
+      "骇"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S194",
+    "frequency_sum": 12
+  },
+  {
+    "characters": [
+      "玩",
+      "顽"
+    ],
+    "tip_zh": "部件不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S219",
+    "frequency_sum": 12
+  },
+  {
+    "characters": [
+      "俗",
+      "裕"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S237",
+    "frequency_sum": 12
+  },
+  {
+    "characters": [
+      "已",
+      "己"
+    ],
+    "tip_zh": "开口位置",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S005",
+    "frequency_sum": 11
+  },
+  {
+    "characters": [
+      "卖",
+      "买"
+    ],
+    "tip_zh": "顶部笔画",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S006",
+    "frequency_sum": 11
+  },
+  {
+    "characters": [
+      "概",
+      "慨"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S029",
+    "frequency_sum": 11
+  },
+  {
+    "characters": [
+      "宗",
+      "崇"
+    ],
+    "tip_zh": "顶部部件",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S085",
+    "frequency_sum": 11
+  },
+  {
+    "characters": [
+      "凉",
+      "谅",
+      "晾"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S195",
+    "frequency_sum": 11
+  },
+  {
+    "characters": [
+      "守",
+      "宇"
+    ],
+    "tip_zh": "下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S211",
+    "frequency_sum": 11
+  },
+  {
+    "characters": [
+      "悲",
+      "辈"
+    ],
+    "tip_zh": "下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S262",
+    "frequency_sum": 11
+  },
+  {
+    "characters": [
+      "博",
+      "搏",
+      "膊"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S266",
+    "frequency_sum": 11
+  },
+  {
+    "characters": [
+      "拔",
+      "拨"
+    ],
+    "tip_zh": "右侧部件",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S018",
+    "frequency_sum": 10
+  },
+  {
+    "characters": [
+      "牛",
+      "午"
+    ],
+    "tip_zh": "竖画是否出头",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S039",
+    "frequency_sum": 10
+  },
+  {
+    "characters": [
+      "更",
+      "吏"
+    ],
+    "tip_zh": "内部结构",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S065",
+    "frequency_sum": 10
+  },
+  {
+    "characters": [
+      "妙",
+      "秒"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S149",
+    "frequency_sum": 10
+  },
+  {
+    "characters": [
+      "休",
+      "沐"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S160",
+    "frequency_sum": 10
+  },
+  {
+    "characters": [
+      "龙",
+      "尤"
+    ],
+    "tip_zh": "笔画不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S201",
+    "frequency_sum": 10
+  },
+  {
+    "characters": [
+      "恰",
+      "拾",
+      "洽"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S240",
+    "frequency_sum": 10
+  },
+  {
+    "characters": [
+      "检",
+      "剑"
+    ],
+    "tip_zh": "部件不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S249",
+    "frequency_sum": 10
+  },
+  {
+    "characters": [
+      "巨",
+      "距",
+      "拒"
+    ],
+    "tip_zh": "左旁有无或不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S258",
+    "frequency_sum": 10
+  },
+  {
+    "characters": [
+      "洞",
+      "铜",
+      "筒"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S031",
+    "frequency_sum": 9
+  },
+  {
+    "characters": [
+      "醒",
+      "腥"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S122",
+    "frequency_sum": 9
+  },
+  {
+    "characters": [
+      "谋",
+      "某"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S133",
+    "frequency_sum": 9
+  },
+  {
+    "characters": [
+      "竞",
+      "竟"
+    ],
+    "tip_zh": "下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S135",
+    "frequency_sum": 9
+  },
+  {
+    "characters": [
+      "社",
+      "杜"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S163",
+    "frequency_sum": 9
+  },
+  {
+    "characters": [
+      "载",
+      "戴"
+    ],
+    "tip_zh": "内部部件",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S170",
+    "frequency_sum": 9
+  },
+  {
+    "characters": [
+      "储",
+      "诸"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S181",
+    "frequency_sum": 9
+  },
+  {
+    "characters": [
+      "龙",
+      "庞"
+    ],
+    "tip_zh": "外框有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S205",
+    "frequency_sum": 9
+  },
+  {
+    "characters": [
+      "答",
+      "塔"
+    ],
+    "tip_zh": "结构不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S242",
+    "frequency_sum": 9
+  },
+  {
+    "characters": [
+      "捕",
+      "铺"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S268",
+    "frequency_sum": 9
+  },
+  {
+    "characters": [
+      "桥",
+      "娇",
+      "骄",
+      "轿"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S033",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "予",
+      "矛"
+    ],
+    "tip_zh": "撇画有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S062",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "详",
+      "祥"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S093",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "银",
+      "狠",
+      "很"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S097",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "搜",
+      "瘦",
+      "艘"
+    ],
+    "tip_zh": "外部或左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S128",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "媒",
+      "煤"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S132",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "吵",
+      "炒",
+      "抄"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S148",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "沙",
+      "纱"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S150",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "填",
+      "镇"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S174",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "恰",
+      "洽"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S241",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "给",
+      "绘"
+    ],
+    "tip_zh": "右侧不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S245",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "碑",
+      "卑"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S265",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "普",
+      "谱"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S271",
+    "frequency_sum": 8
+  },
+  {
+    "characters": [
+      "十",
+      "七"
+    ],
+    "tip_zh": "笔画方向",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S044",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "束",
+      "柬"
+    ],
+    "tip_zh": "框内笔画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S058",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "抱",
+      "袍"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S091",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "均",
+      "钧"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S095",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "阅",
+      "悦"
+    ],
+    "tip_zh": "外部或左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S102",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "旬",
+      "询"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S106",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "陶",
+      "淘"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S111",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "削",
+      "肖"
+    ],
+    "tip_zh": "右侧立刀有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S116",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "惜",
+      "昔"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S121",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "孤",
+      "狐"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S123",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "瓜",
+      "爪"
+    ],
+    "tip_zh": "笔画位置",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S124",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "搜",
+      "嫂"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S129",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "填",
+      "慎"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S175",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "著",
+      "煮"
+    ],
+    "tip_zh": "顶部或下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S180",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "诸",
+      "绪"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S184",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "扰",
+      "拢"
+    ],
+    "tip_zh": "右侧不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S202",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "巨",
+      "臣"
+    ],
+    "tip_zh": "内部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S257",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "铺",
+      "辅"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S269",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "捕",
+      "哺"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S270",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "普",
+      "晋"
+    ],
+    "tip_zh": "顶部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S272",
+    "frequency_sum": 7
+  },
+  {
+    "characters": [
+      "喝",
+      "渴"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S017",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "几",
+      "凡"
+    ],
+    "tip_zh": "点画有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S053",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "搞",
+      "稿"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S114",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "撤",
+      "澈"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S130",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "忆",
+      "亿"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S156",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "堵",
+      "赌"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S182",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "织",
+      "帜"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S187",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "笼",
+      "聋",
+      "垄"
+    ],
+    "tip_zh": "下部或顶部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S203",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "康",
+      "庸"
+    ],
+    "tip_zh": "内部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S206",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "糖",
+      "塘"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S208",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "链",
+      "莲"
+    ],
+    "tip_zh": "左旁有无及顶部",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S224",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "谷",
+      "浴"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S233",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "欲",
+      "浴"
+    ],
+    "tip_zh": "部件不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S234",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "欲",
+      "裕"
+    ],
+    "tip_zh": "部件不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S236",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "搭",
+      "塔"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S243",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "脸",
+      "敛"
+    ],
+    "tip_zh": "部件不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S250",
+    "frequency_sum": 6
+  },
+  {
+    "characters": [
+      "睛",
+      "晴"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S026",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "夕",
+      "勺"
+    ],
+    "tip_zh": "框内点画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S068",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "页",
+      "贝"
+    ],
+    "tip_zh": "顶部横撇",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S078",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "淘",
+      "掏"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S110",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "摘",
+      "滴"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S113",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "脆",
+      "跪"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S118",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "林",
+      "森"
+    ],
+    "tip_zh": "木的数量",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S161",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "林",
+      "淋"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S162",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "汗",
+      "旱"
+    ],
+    "tip_zh": "结构不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S166",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "刊",
+      "刑"
+    ],
+    "tip_zh": "左侧不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S167",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "喷",
+      "愤"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S172",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "暑",
+      "署"
+    ],
+    "tip_zh": "顶部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S178",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "宠",
+      "庞"
+    ],
+    "tip_zh": "外框不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S204",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "宁",
+      "宇"
+    ],
+    "tip_zh": "下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S213",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "酷",
+      "酪"
+    ],
+    "tip_zh": "右侧不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S226",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "给",
+      "哈"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S244",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "匠",
+      "匹"
+    ],
+    "tip_zh": "框内不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S256",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "柜",
+      "拒"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S259",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "亚",
+      "晋"
+    ],
+    "tip_zh": "下部有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S273",
+    "frequency_sum": 5
+  },
+  {
+    "characters": [
+      "鸟",
+      "乌"
+    ],
+    "tip_zh": "点的有无",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S011",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "粘",
+      "沾"
+    ],
+    "tip_zh": "形旁",
+    "status": "teaching_seed_not_exhaustive",
+    "group_id": "S028",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "叉",
+      "又"
+    ],
+    "tip_zh": "点画有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S042",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "夹",
+      "央"
+    ],
+    "tip_zh": "点撇位置",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S066",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "丸",
+      "九"
+    ],
+    "tip_zh": "点画有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S067",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "祸",
+      "涡"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S087",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "饿",
+      "鹅"
+    ],
+    "tip_zh": "部件不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S143",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "厅",
+      "丁"
+    ],
+    "tip_zh": "外部部件",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S158",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "杆",
+      "肝"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S164",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "愤",
+      "坟"
+    ],
+    "tip_zh": "右侧不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S173",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "堵",
+      "睹"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S183",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "秀",
+      "秃"
+    ],
+    "tip_zh": "下部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S191",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "康",
+      "唐"
+    ],
+    "tip_zh": "内部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S207",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "庙",
+      "宙"
+    ],
+    "tip_zh": "顶部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S209",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "亚",
+      "哑"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S276",
+    "frequency_sum": 4
+  },
+  {
+    "characters": [
+      "史",
+      "吏"
+    ],
+    "tip_zh": "顶部横画",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S064",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "钩",
+      "钓"
+    ],
+    "tip_zh": "右侧不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S094",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "伐",
+      "阀"
+    ],
+    "tip_zh": "外框不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S100",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "句",
+      "甸"
+    ],
+    "tip_zh": "框内不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S107",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "拘",
+      "狗"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S108",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "句",
+      "苟"
+    ],
+    "tip_zh": "顶部部件有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S109",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "蜡",
+      "腊"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S119",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "妨",
+      "坊"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S152",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "绣",
+      "锈"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S189",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "稻",
+      "滔"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S192",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "嫁",
+      "稼"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S193",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "碗",
+      "婉"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S216",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "碗",
+      "腕"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S217",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "框",
+      "筐"
+    ],
+    "tip_zh": "结构不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S260",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "脾",
+      "啤"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S264",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "敷",
+      "傅"
+    ],
+    "tip_zh": "部件不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S267",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "壳",
+      "壶"
+    ],
+    "tip_zh": "内部不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S277",
+    "frequency_sum": 3
+  },
+  {
+    "characters": [
+      "踢",
+      "锡"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S096",
+    "frequency_sum": 2
+  },
+  {
+    "characters": [
+      "悄",
+      "俏"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S117",
+    "frequency_sum": 2
+  },
+  {
+    "characters": [
+      "爬",
+      "爪"
+    ],
+    "tip_zh": "部件有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S125",
+    "frequency_sum": 2
+  },
+  {
+    "characters": [
+      "丁",
+      "叮"
+    ],
+    "tip_zh": "左旁有无",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S159",
+    "frequency_sum": 2
+  },
+  {
+    "characters": [
+      "绳",
+      "蝇"
+    ],
+    "tip_zh": "左旁不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S188",
+    "frequency_sum": 2
+  },
+  {
+    "characters": [
+      "欧",
+      "殴"
+    ],
+    "tip_zh": "右侧不同",
+    "status": "teaching_candidate_not_exhaustive",
+    "group_id": "S254",
+    "frequency_sum": 2
+  }
+]

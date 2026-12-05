@@ -1,0 +1,175 @@
+{
+  "status": "passed",
+  "ranges": [
+    {
+      "lo": 1,
+      "hi": 1,
+      "readings": 266,
+      "pilotQuestions": 15
+    },
+    {
+      "lo": 1,
+      "hi": 2,
+      "readings": 396,
+      "pilotQuestions": 32
+    },
+    {
+      "lo": 1,
+      "hi": 3,
+      "readings": 709,
+      "pilotQuestions": 63
+    },
+    {
+      "lo": 1,
+      "hi": 4,
+      "readings": 1187,
+      "pilotQuestions": 69
+    },
+    {
+      "lo": 1,
+      "hi": 5,
+      "readings": 1662,
+      "pilotQuestions": 70
+    },
+    {
+      "lo": 1,
+      "hi": 6,
+      "readings": 2125,
+      "pilotQuestions": 71
+    },
+    {
+      "lo": 1,
+      "hi": 7,
+      "readings": 3426,
+      "pilotQuestions": 71
+    },
+    {
+      "lo": 2,
+      "hi": 2,
+      "readings": 208,
+      "pilotQuestions": 12
+    },
+    {
+      "lo": 2,
+      "hi": 3,
+      "readings": 597,
+      "pilotQuestions": 37
+    },
+    {
+      "lo": 2,
+      "hi": 4,
+      "readings": 1118,
+      "pilotQuestions": 38
+    },
+    {
+      "lo": 2,
+      "hi": 5,
+      "readings": 1611,
+      "pilotQuestions": 39
+    },
+    {
+      "lo": 2,
+      "hi": 6,
+      "readings": 2080,
+      "pilotQuestions": 39
+    },
+    {
+      "lo": 2,
+      "hi": 7,
+      "readings": 3387,
+      "pilotQuestions": 39
+    },
+    {
+      "lo": 3,
+      "hi": 3,
+      "readings": 494,
+      "pilotQuestions": 25
+    },
+    {
+      "lo": 3,
+      "hi": 4,
+      "readings": 1056,
+      "pilotQuestions": 25
+    },
+    {
+      "lo": 3,
+      "hi": 5,
+      "readings": 1572,
+      "pilotQuestions": 26
+    },
+    {
+      "lo": 3,
+      "hi": 6,
+      "readings": 2046,
+      "pilotQuestions": 26
+    },
+    {
+      "lo": 3,
+      "hi": 7,
+      "readings": 3365,
+      "pilotQuestions": 26
+    },
+    {
+      "lo": 4,
+      "hi": 4,
+      "readings": 837,
+      "pilotQuestions": 0
+    },
+    {
+      "lo": 4,
+      "hi": 5,
+      "readings": 1459,
+      "pilotQuestions": 0
+    },
+    {
+      "lo": 4,
+      "hi": 6,
+      "readings": 1972,
+      "pilotQuestions": 0
+    },
+    {
+      "lo": 4,
+      "hi": 7,
+      "readings": 3328,
+      "pilotQuestions": 0
+    },
+    {
+      "lo": 5,
+      "hi": 5,
+      "readings": 1167,
+      "pilotQuestions": 0
+    },
+    {
+      "lo": 5,
+      "hi": 6,
+      "readings": 1798,
+      "pilotQuestions": 0
+    },
+    {
+      "lo": 5,
+      "hi": 7,
+      "readings": 3251,
+      "pilotQuestions": 0
+    },
+    {
+      "lo": 6,
+      "hi": 6,
+      "readings": 1402,
+      "pilotQuestions": 0
+    },
+    {
+      "lo": 6,
+      "hi": 7,
+      "readings": 3139,
+      "pilotQuestions": 0
+    },
+    {
+      "lo": 7,
+      "hi": 7,
+      "readings": 2949,
+      "pilotQuestions": 0
+    }
+  ],
+  "sourceWordDifferences": 0,
+  "characterSnapshotIdentical": true
+}
