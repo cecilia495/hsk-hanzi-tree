@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["index.html", "style.css", "app.js", "data/**", "assets/**", "licenses/**", "THIRD-PARTY-NOTICES.txt", "release-rights.json", "scripts/build.py", "scripts/validate.py", ".github/workflows/pages.yml"]
+    paths: ["index.html", "style.css", "app.js", "upgrade.js", "upgrade-model.js", "data/**", "assets/**", "licenses/**", "THIRD-PARTY-NOTICES.txt", "UPGRADE-DATA-NOTES.txt", "scripts/validate-upgrade.cjs", "scripts/upgrade-import.json", "release-rights.json", "scripts/build.py", "scripts/validate.py", ".github/workflows/pages.yml"]
 permissions:
   contents: read
 concurrency:
@@ -11,6 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

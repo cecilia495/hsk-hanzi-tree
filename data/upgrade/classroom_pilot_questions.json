@@ -1,0 +1,1664 @@
+[
+  {
+    "type": "shape_completion",
+    "word_id": 87,
+    "level": 1,
+    "position": 1,
+    "answer": "人",
+    "options": [
+      "人",
+      "入",
+      "八"
+    ],
+    "word": "家人",
+    "masked_word": "家□",
+    "pinyin": "jiārén",
+    "english": "family member",
+    "answer_reading_id": "人:rén",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "人": 1,
+      "入": 4,
+      "八": 1
+    },
+    "id": "Q:shape_completion:87:1",
+    "feedback_en": "人 means person; 入 means enter; 八 means eight.",
+    "source_candidate_id": "Q:shape_completion:87:1",
+    "example_word_pinyin": "jiārén"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 27,
+    "level": 1,
+    "position": 0,
+    "answer": "大",
+    "options": [
+      "大",
+      "太"
+    ],
+    "word": "大学",
+    "masked_word": "□学",
+    "pinyin": "dàxué",
+    "english": "university",
+    "answer_reading_id": "大:dà",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "大": 1,
+      "太": 1
+    },
+    "id": "Q:shape_completion:27:0",
+    "feedback_en": "大 has no dot; 太 has a dot below.",
+    "source_candidate_id": "Q:shape_completion:27:0",
+    "example_word_pinyin": "dàxué"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 189,
+    "level": 1,
+    "position": 0,
+    "answer": "手",
+    "options": [
+      "手",
+      "毛"
+    ],
+    "word": "手机",
+    "masked_word": "□机",
+    "pinyin": "shǒujī",
+    "english": "mobile phone",
+    "answer_reading_id": "手:shǒu",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "手": 1,
+      "毛": 3
+    },
+    "id": "Q:shape_completion:189:0",
+    "feedback_en": "手 means hand; 毛 means hair or fur. Compare their final strokes.",
+    "source_candidate_id": "Q:shape_completion:189:0",
+    "example_word_pinyin": "shǒujī"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 94,
+    "level": 1,
+    "position": 1,
+    "answer": "天",
+    "options": [
+      "天",
+      "夫"
+    ],
+    "word": "今天",
+    "masked_word": "今□",
+    "pinyin": "jīntiān",
+    "english": "today",
+    "answer_reading_id": "天:tiān",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "天": 1,
+      "夫": 2
+    },
+    "id": "Q:shape_completion:94:1",
+    "feedback_en": "天 starts with two horizontal strokes; 夫 has a stroke extending above the upper horizontal.",
+    "source_candidate_id": "Q:shape_completion:94:1",
+    "example_word_pinyin": "jīntiān"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 98,
+    "level": 1,
+    "position": 0,
+    "answer": "开",
+    "options": [
+      "开",
+      "井"
+    ],
+    "word": "开车",
+    "masked_word": "□车",
+    "pinyin": "kāichē",
+    "english": "to drive",
+    "answer_reading_id": "开:kāi",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "开": 1,
+      "井": 6
+    },
+    "id": "Q:shape_completion:98:0",
+    "feedback_en": "开 means open or operate; 井 means well. Compare the left descending stroke.",
+    "source_candidate_id": "Q:shape_completion:98:0",
+    "example_word_pinyin": "kāichē"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 244,
+    "level": 1,
+    "position": 2,
+    "answer": "日",
+    "options": [
+      "日",
+      "目"
+    ],
+    "word": "星期日",
+    "masked_word": "星期□",
+    "pinyin": "xīngqīrì",
+    "english": "Sunday",
+    "answer_reading_id": "日:rì",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "日": 1,
+      "目": 3
+    },
+    "id": "Q:shape_completion:244:2",
+    "feedback_en": "日 has one internal horizontal stroke; 目 has two.",
+    "source_candidate_id": "Q:shape_completion:244:2",
+    "example_word_pinyin": "xīngqīrì"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 130,
+    "level": 1,
+    "position": 0,
+    "answer": "名",
+    "options": [
+      "名",
+      "各"
+    ],
+    "word": "名字",
+    "masked_word": "□字",
+    "pinyin": "míngzi",
+    "english": "name",
+    "answer_reading_id": "名:míng",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "名": 1,
+      "各": 4
+    },
+    "id": "Q:shape_completion:130:0",
+    "feedback_en": "名 begins with 夕; 各 begins with 夂.",
+    "source_candidate_id": "Q:shape_completion:130:0",
+    "example_word_pinyin": "míngzi"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 35,
+    "level": 1,
+    "position": 0,
+    "answer": "电",
+    "options": [
+      "电",
+      "申"
+    ],
+    "word": "电话",
+    "masked_word": "□话",
+    "pinyin": "diànhuà",
+    "english": "telephone",
+    "answer_reading_id": "电:diàn",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "电": 1,
+      "申": 4
+    },
+    "id": "Q:shape_completion:35:0",
+    "feedback_en": "电 ends in a curved hook; 申 ends in a vertical stroke.",
+    "source_candidate_id": "Q:shape_completion:35:0",
+    "example_word_pinyin": "diànhuà"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 286,
+    "level": 1,
+    "position": 0,
+    "answer": "正",
+    "options": [
+      "正",
+      "止"
+    ],
+    "word": "正在",
+    "masked_word": "□在",
+    "pinyin": "zhèngzài",
+    "english": "currently doing something",
+    "answer_reading_id": "正:zhèng",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "正": 1,
+      "止": 4
+    },
+    "id": "Q:shape_completion:286:0",
+    "feedback_en": "正 has an extra upper horizontal stroke compared with 止.",
+    "source_candidate_id": "Q:shape_completion:286:0",
+    "example_word_pinyin": "zhèngzài"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 186,
+    "level": 1,
+    "position": 1,
+    "answer": "间",
+    "options": [
+      "间",
+      "问"
+    ],
+    "word": "时间",
+    "masked_word": "时□",
+    "pinyin": "shíjiān",
+    "english": "time",
+    "answer_reading_id": "间:jiān",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "间": 1,
+      "问": 1
+    },
+    "id": "Q:shape_completion:186:1",
+    "feedback_en": "间 contains 日; 问 contains 口 inside 门.",
+    "source_candidate_id": "Q:shape_completion:186:1",
+    "example_word_pinyin": "shíjiān"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 166,
+    "level": 1,
+    "position": 0,
+    "answer": "请",
+    "options": [
+      "请",
+      "情",
+      "清"
+    ],
+    "word": "请问",
+    "masked_word": "□问",
+    "pinyin": "qǐngwèn",
+    "english": "excuse me, may I ask?",
+    "answer_reading_id": "请:qǐng",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "请": 1,
+      "情": 2,
+      "清": 3
+    },
+    "id": "Q:shape_completion:166:0",
+    "feedback_en": "请 has 讠 for speech; 情 has 忄 for feelings; 清 has 氵 for water.",
+    "source_candidate_id": "Q:shape_completion:166:0",
+    "example_word_pinyin": "qǐngwèn"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 155,
+    "level": 1,
+    "position": 1,
+    "answer": "士",
+    "options": [
+      "士",
+      "土"
+    ],
+    "word": "女士",
+    "masked_word": "女□",
+    "pinyin": "nǚshì",
+    "english": "Ms.; lady",
+    "answer_reading_id": "士:shì",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "士": 1,
+      "土": 4
+    },
+    "id": "Q:shape_completion:155:1",
+    "feedback_en": "士 has a longer upper horizontal; 土 has a longer lower horizontal.",
+    "source_candidate_id": "Q:shape_completion:155:1",
+    "example_word_pinyin": "nǚshì"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 235,
+    "level": 1,
+    "position": 2,
+    "answer": "友",
+    "options": [
+      "友",
+      "反"
+    ],
+    "word": "小朋友",
+    "masked_word": "小朋□",
+    "pinyin": "xiǎopéngyǒu",
+    "english": "young friend; child",
+    "answer_reading_id": "友:yǒu",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "友": 1,
+      "反": 4
+    },
+    "id": "Q:shape_completion:235:2",
+    "feedback_en": "友 starts with a horizontal stroke and a descending left stroke; 反 begins with two descending left strokes.",
+    "source_candidate_id": "Q:shape_completion:235:2",
+    "example_word_pinyin": "xiǎopéngyǒu"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 246,
+    "level": 1,
+    "position": 0,
+    "answer": "休",
+    "options": [
+      "休",
+      "体"
+    ],
+    "word": "休息",
+    "masked_word": "□息",
+    "pinyin": "xiūxi",
+    "english": "to rest",
+    "answer_reading_id": "休:xiū",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "休": 1,
+      "体": 2
+    },
+    "id": "Q:shape_completion:246:0",
+    "feedback_en": "休 is 亻 plus 木; 体 is 亻 plus 本.",
+    "source_candidate_id": "Q:shape_completion:246:0",
+    "example_word_pinyin": "xiūxi"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 494,
+    "level": 2,
+    "position": 1,
+    "answer": "己",
+    "options": [
+      "己",
+      "已"
+    ],
+    "word": "自己",
+    "masked_word": "自□",
+    "pinyin": "zìjǐ",
+    "english": "oneself",
+    "answer_reading_id": "己:jǐ",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "己": 2,
+      "已": 2
+    },
+    "id": "Q:shape_completion:494:1",
+    "feedback_en": "己 has a lower start to its final bent stroke; 已 starts that stroke higher.",
+    "source_candidate_id": "Q:shape_completion:494:1",
+    "example_word_pinyin": "zìjǐ"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 472,
+    "level": 2,
+    "position": 0,
+    "answer": "已",
+    "options": [
+      "已",
+      "己"
+    ],
+    "word": "已经",
+    "masked_word": "□经",
+    "pinyin": "yǐjīng",
+    "english": "already",
+    "answer_reading_id": "已:yǐ",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "已": 2,
+      "己": 2
+    },
+    "id": "Q:shape_completion:472:0",
+    "feedback_en": "已 has a higher start to its final bent stroke than 己.",
+    "source_candidate_id": "Q:shape_completion:472:0",
+    "example_word_pinyin": "yǐjīng"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 429,
+    "level": 2,
+    "position": 1,
+    "answer": "体",
+    "options": [
+      "体",
+      "休"
+    ],
+    "word": "身体",
+    "masked_word": "身□",
+    "pinyin": "shēntǐ",
+    "english": "body",
+    "answer_reading_id": "体:tǐ",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "体": 2,
+      "休": 1
+    },
+    "id": "Q:shape_completion:429:1",
+    "feedback_en": "体 contains 本; 休 contains 木.",
+    "source_candidate_id": "Q:shape_completion:429:1",
+    "example_word_pinyin": "shēntǐ"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 415,
+    "level": 2,
+    "position": 0,
+    "answer": "跑",
+    "options": [
+      "跑",
+      "抱",
+      "泡"
+    ],
+    "word": "跑步",
+    "masked_word": "□步",
+    "pinyin": "pǎobù",
+    "english": "to run; to jog",
+    "answer_reading_id": "跑:pǎo",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "跑": 2,
+      "抱": 4,
+      "泡": 6
+    },
+    "id": "Q:shape_completion:415:0",
+    "feedback_en": "跑 has 足 on the left; 抱 has 扌; 泡 has 氵.",
+    "source_candidate_id": "Q:shape_completion:415:0",
+    "example_word_pinyin": "pǎobù"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 807,
+    "level": 3,
+    "position": 0,
+    "answer": "清",
+    "options": [
+      "清",
+      "请",
+      "情"
+    ],
+    "word": "清楚",
+    "masked_word": "□楚",
+    "pinyin": "qīngchu",
+    "english": "clear; clearly",
+    "answer_reading_id": "清:qīng",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "清": 3,
+      "请": 1,
+      "情": 2
+    },
+    "id": "Q:shape_completion:807:0",
+    "feedback_en": "清 has 氵; 请 has 讠; 情 has 忄.",
+    "source_candidate_id": "Q:shape_completion:807:0",
+    "example_word_pinyin": "qīngchu"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 986,
+    "level": 3,
+    "position": 1,
+    "answer": "末",
+    "options": [
+      "末",
+      "未"
+    ],
+    "word": "周末",
+    "masked_word": "周□",
+    "pinyin": "zhōumò",
+    "english": "weekend",
+    "answer_reading_id": "末:mò",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "末": 3,
+      "未": 5
+    },
+    "id": "Q:shape_completion:986:1",
+    "feedback_en": "末 has a longer top horizontal; 未 has a longer second horizontal.",
+    "source_candidate_id": "Q:shape_completion:986:1",
+    "example_word_pinyin": "zhōumò"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 989,
+    "level": 3,
+    "position": 0,
+    "answer": "住",
+    "options": [
+      "住",
+      "注"
+    ],
+    "word": "住院",
+    "masked_word": "□院",
+    "pinyin": "zhùyuàn",
+    "english": "to be hospitalized",
+    "answer_reading_id": "住:zhù",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "住": 1,
+      "注": 3
+    },
+    "id": "Q:shape_completion:989:0",
+    "feedback_en": "住 has 亻; 注 has 氵.",
+    "source_candidate_id": "Q:shape_completion:989:0",
+    "example_word_pinyin": "zhùyuàn"
+  },
+  {
+    "type": "shape_completion",
+    "word_id": 988,
+    "level": 3,
+    "position": 0,
+    "answer": "注",
+    "options": [
+      "注",
+      "住"
+    ],
+    "word": "注意",
+    "masked_word": "□意",
+    "pinyin": "zhùyì",
+    "english": "to pay attention",
+    "answer_reading_id": "注:zhù",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "注": 3,
+      "住": 1
+    },
+    "id": "Q:shape_completion:988:0",
+    "feedback_en": "注 has 氵; 住 has 亻.",
+    "source_candidate_id": "Q:shape_completion:988:0",
+    "example_word_pinyin": "zhùyì"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 208,
+    "level": 1,
+    "position": 1,
+    "answer": "气",
+    "options": [
+      "气",
+      "汽"
+    ],
+    "word": "天气",
+    "masked_word": "天□",
+    "pinyin": "tiānqì",
+    "english": "weather",
+    "answer_reading_id": "气:qì",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "气": 1,
+      "汽": 3
+    },
+    "id": "Q:homophone_completion:208:1",
+    "feedback_en": "气 is used in 天气; 汽 is used in 汽车.",
+    "source_candidate_id": "Q:homophone_completion:208:1",
+    "example_word_pinyin": "tiānqì"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 63,
+    "level": 1,
+    "position": 1,
+    "answer": "作",
+    "options": [
+      "作",
+      "做",
+      "坐"
+    ],
+    "word": "工作",
+    "masked_word": "工□",
+    "pinyin": "gōngzuò",
+    "english": "work; to work",
+    "answer_reading_id": "作:zuò",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "作": 1,
+      "做": 1,
+      "坐": 1
+    },
+    "id": "Q:homophone_completion:63:1",
+    "feedback_en": "工作 uses 作; 做 is used in 做饭; 坐 is used in 坐车.",
+    "source_candidate_id": "Q:homophone_completion:63:1",
+    "example_word_pinyin": "gōngzuò"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 300,
+    "level": 1,
+    "position": 0,
+    "answer": "做",
+    "options": [
+      "做",
+      "作",
+      "坐"
+    ],
+    "word": "做饭",
+    "masked_word": "□饭",
+    "pinyin": "zuò fàn",
+    "english": "to cook",
+    "answer_reading_id": "做:zuò",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "做": 1,
+      "作": 1,
+      "坐": 1
+    },
+    "id": "Q:homophone_completion:300:0",
+    "feedback_en": "做饭 uses 做; 工作 uses 作; 坐车 uses 坐.",
+    "source_candidate_id": "Q:homophone_completion:300:0",
+    "example_word_pinyin": "zuò fàn"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 186,
+    "level": 1,
+    "position": 0,
+    "answer": "时",
+    "options": [
+      "时",
+      "实",
+      "食"
+    ],
+    "word": "时间",
+    "masked_word": "□间",
+    "pinyin": "shíjiān",
+    "english": "time",
+    "answer_reading_id": "时:shí",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "时": 1,
+      "实": 3,
+      "食": 4
+    },
+    "id": "Q:homophone_completion:186:0",
+    "feedback_en": "时 relates to time; 实 occurs in 事实; 食 relates to food.",
+    "source_candidate_id": "Q:homophone_completion:186:0",
+    "example_word_pinyin": "shíjiān"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 35,
+    "level": 1,
+    "position": 1,
+    "answer": "话",
+    "options": [
+      "话",
+      "画"
+    ],
+    "word": "电话",
+    "masked_word": "电□",
+    "pinyin": "diànhuà",
+    "english": "telephone",
+    "answer_reading_id": "话:huà",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "话": 1,
+      "画": 2
+    },
+    "id": "Q:homophone_completion:35:1",
+    "feedback_en": "话 relates to speech; 画 relates to drawing.",
+    "source_candidate_id": "Q:homophone_completion:35:1",
+    "example_word_pinyin": "diànhuà"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 286,
+    "level": 1,
+    "position": 1,
+    "answer": "在",
+    "options": [
+      "在",
+      "再"
+    ],
+    "word": "正在",
+    "masked_word": "正□",
+    "pinyin": "zhèngzài",
+    "english": "currently doing something",
+    "answer_reading_id": "在:zài",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "在": 1,
+      "再": 1
+    },
+    "id": "Q:homophone_completion:286:1",
+    "feedback_en": "在 marks an ongoing action here; 再 means again or then.",
+    "source_candidate_id": "Q:homophone_completion:286:1",
+    "example_word_pinyin": "zhèngzài"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 75,
+    "level": 1,
+    "position": 1,
+    "answer": "玩",
+    "options": [
+      "玩",
+      "完"
+    ],
+    "word": "好玩儿",
+    "masked_word": "好□儿",
+    "pinyin": "hǎowánr",
+    "english": "fun",
+    "answer_reading_id": "玩:wán",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "玩": 1,
+      "完": 2
+    },
+    "id": "Q:homophone_completion:75:1",
+    "feedback_en": "玩 means play; 完 means finish.",
+    "source_candidate_id": "Q:homophone_completion:75:1",
+    "example_word_pinyin": "hǎowánr"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 183,
+    "level": 1,
+    "position": 0,
+    "answer": "生",
+    "options": [
+      "生",
+      "声"
+    ],
+    "word": "生病",
+    "masked_word": "□病",
+    "pinyin": "shēngbìng",
+    "english": "to fall ill",
+    "answer_reading_id": "生:shēng",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "生": 1,
+      "声": 3
+    },
+    "id": "Q:homophone_completion:183:0",
+    "feedback_en": "生病 means become ill; 声 means sound.",
+    "source_candidate_id": "Q:homophone_completion:183:0",
+    "example_word_pinyin": "shēngbìng"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 57,
+    "level": 1,
+    "position": 0,
+    "answer": "高",
+    "options": [
+      "高",
+      "糕"
+    ],
+    "word": "高兴",
+    "masked_word": "□兴",
+    "pinyin": "gāoxìng",
+    "english": "happy",
+    "answer_reading_id": "高:gāo",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "高": 1,
+      "糕": 3
+    },
+    "id": "Q:homophone_completion:57:0",
+    "feedback_en": "高兴 means happy; 糕 means cake.",
+    "source_candidate_id": "Q:homophone_completion:57:0",
+    "example_word_pinyin": "gāoxìng"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 381,
+    "level": 2,
+    "position": 1,
+    "answer": "试",
+    "options": [
+      "试",
+      "是",
+      "事"
+    ],
+    "word": "考试",
+    "masked_word": "考□",
+    "pinyin": "kǎoshì",
+    "english": "exam; to take an exam",
+    "answer_reading_id": "试:shì",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "试": 2,
+      "是": 1,
+      "事": 1
+    },
+    "id": "Q:homophone_completion:381:1",
+    "feedback_en": "试 relates to testing; 是 means be; 事 means matter.",
+    "source_candidate_id": "Q:homophone_completion:381:1",
+    "example_word_pinyin": "kǎoshì"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 368,
+    "level": 2,
+    "position": 1,
+    "answer": "室",
+    "options": [
+      "室",
+      "事",
+      "是"
+    ],
+    "word": "教室",
+    "masked_word": "教□",
+    "pinyin": "jiàoshì",
+    "english": "classroom",
+    "answer_reading_id": "室:shì",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "室": 2,
+      "事": 1,
+      "是": 1
+    },
+    "id": "Q:homophone_completion:368:1",
+    "feedback_en": "室 means room; 事 means matter; 是 means be.",
+    "source_candidate_id": "Q:homophone_completion:368:1",
+    "example_word_pinyin": "jiàoshì"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 415,
+    "level": 2,
+    "position": 1,
+    "answer": "步",
+    "options": [
+      "步",
+      "不",
+      "部"
+    ],
+    "word": "跑步",
+    "masked_word": "跑□",
+    "pinyin": "pǎobù",
+    "english": "to run; to jog",
+    "answer_reading_id": "步:bù",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "步": 2,
+      "不": 1,
+      "部": 4
+    },
+    "id": "Q:homophone_completion:415:1",
+    "feedback_en": "步 means step; 不 negates; 部 means part or division.",
+    "source_candidate_id": "Q:homophone_completion:415:1",
+    "example_word_pinyin": "pǎobù"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 472,
+    "level": 2,
+    "position": 0,
+    "answer": "已",
+    "options": [
+      "已",
+      "以"
+    ],
+    "word": "已经",
+    "masked_word": "□经",
+    "pinyin": "yǐjīng",
+    "english": "already",
+    "answer_reading_id": "已:yǐ",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "已": 2,
+      "以": 1
+    },
+    "id": "Q:homophone_completion:472:0",
+    "feedback_en": "已经 uses 已; 以 appears in 以后 and 以前.",
+    "source_candidate_id": "Q:homophone_completion:472:0",
+    "example_word_pinyin": "yǐjīng"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 831,
+    "level": 3,
+    "position": 0,
+    "answer": "声",
+    "options": [
+      "声",
+      "生"
+    ],
+    "word": "声音",
+    "masked_word": "□音",
+    "pinyin": "shēngyīn",
+    "english": "sound; voice",
+    "answer_reading_id": "声:shēng",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "声": 3,
+      "生": 1
+    },
+    "id": "Q:homophone_completion:831:0",
+    "feedback_en": "声 means sound; 生 appears in 学生 and 生病.",
+    "source_candidate_id": "Q:homophone_completion:831:0",
+    "example_word_pinyin": "shēngyīn"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 807,
+    "level": 3,
+    "position": 0,
+    "answer": "清",
+    "options": [
+      "清",
+      "轻",
+      "青"
+    ],
+    "word": "清楚",
+    "masked_word": "□楚",
+    "pinyin": "qīngchu",
+    "english": "clear; clearly",
+    "answer_reading_id": "清:qīng",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "清": 3,
+      "轻": 3,
+      "青": 4
+    },
+    "id": "Q:homophone_completion:807:0",
+    "feedback_en": "清 means clear; 轻 means light; 青 refers to a blue-green color or youth.",
+    "source_candidate_id": "Q:homophone_completion:807:0",
+    "example_word_pinyin": "qīngchu"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 784,
+    "level": 3,
+    "position": 1,
+    "answer": "轻",
+    "options": [
+      "轻",
+      "清",
+      "青"
+    ],
+    "word": "年轻",
+    "masked_word": "年□",
+    "pinyin": "niánqīng",
+    "english": "young",
+    "answer_reading_id": "轻:qīng",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "轻": 3,
+      "清": 3,
+      "青": 4
+    },
+    "id": "Q:homophone_completion:784:1",
+    "feedback_en": "年轻 uses 轻; 清 means clear; 青 appears in 青年.",
+    "source_candidate_id": "Q:homophone_completion:784:1",
+    "example_word_pinyin": "niánqīng"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 935,
+    "level": 3,
+    "position": 1,
+    "answer": "乐",
+    "options": [
+      "乐",
+      "月",
+      "越"
+    ],
+    "word": "音乐",
+    "masked_word": "音□",
+    "pinyin": "yīnyuè",
+    "english": "music",
+    "answer_reading_id": "乐:yuè",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "乐": 2,
+      "月": 1,
+      "越": 3
+    },
+    "id": "Q:homophone_completion:935:1",
+    "feedback_en": "乐 is read yuè in 音乐; 月 means moon or month; 越 appears in 越来越.",
+    "source_candidate_id": "Q:homophone_completion:935:1",
+    "example_word_pinyin": "yīnyuè"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 988,
+    "level": 3,
+    "position": 0,
+    "answer": "注",
+    "options": [
+      "注",
+      "住",
+      "助"
+    ],
+    "word": "注意",
+    "masked_word": "□意",
+    "pinyin": "zhùyì",
+    "english": "to pay attention",
+    "answer_reading_id": "注:zhù",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "注": 3,
+      "住": 1,
+      "助": 3
+    },
+    "id": "Q:homophone_completion:988:0",
+    "feedback_en": "注意 uses 注; 住 means live or stay; 助 appears in 帮助.",
+    "source_candidate_id": "Q:homophone_completion:988:0",
+    "example_word_pinyin": "zhùyì"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 989,
+    "level": 3,
+    "position": 0,
+    "answer": "住",
+    "options": [
+      "住",
+      "注",
+      "助"
+    ],
+    "word": "住院",
+    "masked_word": "□院",
+    "pinyin": "zhùyuàn",
+    "english": "to be hospitalized",
+    "answer_reading_id": "住:zhù",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "住": 1,
+      "注": 3,
+      "助": 3
+    },
+    "id": "Q:homophone_completion:989:0",
+    "feedback_en": "住 means stay; 注 occurs in 注意; 助 occurs in 帮助.",
+    "source_candidate_id": "Q:homophone_completion:989:0",
+    "example_word_pinyin": "zhùyuàn"
+  },
+  {
+    "type": "homophone_completion",
+    "word_id": 560,
+    "level": 3,
+    "position": 1,
+    "answer": "市",
+    "options": [
+      "市",
+      "是",
+      "事"
+    ],
+    "word": "城市",
+    "masked_word": "城□",
+    "pinyin": "chéngshì",
+    "english": "city",
+    "answer_reading_id": "市:shì",
+    "status": "editorial_selected_classroom_pilot",
+    "option_character_levels": {
+      "市": 1,
+      "是": 1,
+      "事": 1
+    },
+    "id": "Q:homophone_completion:560:1",
+    "feedback_en": "市 means city or market; 是 means be; 事 means matter.",
+    "source_candidate_id": "Q:homophone_completion:560:1",
+    "example_word_pinyin": "chéngshì"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 27,
+    "level": 1,
+    "position": 0,
+    "answer": "dà",
+    "options": [
+      "dà",
+      "dài"
+    ],
+    "character": "大",
+    "word": "大学",
+    "answer_reading_id": "大:dà",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:27:0",
+    "english": "university",
+    "feedback_en": "大 is dà in 大学; it is dài in 大夫 (doctor).",
+    "source_candidate_id": "Q:context_reading:27:0",
+    "example_word_pinyin": "dàxué"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 72,
+    "level": 1,
+    "position": 0,
+    "answer": "hǎo",
+    "options": [
+      "hǎo",
+      "hào"
+    ],
+    "character": "好",
+    "word": "好吃",
+    "answer_reading_id": "好:hǎo",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:72:0",
+    "english": "delicious",
+    "feedback_en": "好 is hǎo in 好吃; it is hào in 爱好.",
+    "source_candidate_id": "Q:context_reading:72:0",
+    "example_word_pinyin": "hǎochī"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 302,
+    "level": 2,
+    "position": 1,
+    "answer": "hào",
+    "options": [
+      "hào",
+      "hǎo"
+    ],
+    "character": "好",
+    "word": "爱好",
+    "answer_reading_id": "好:hào",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:302:1",
+    "english": "hobby; to be fond of",
+    "feedback_en": "好 is hào in 爱好; it is hǎo in 好吃.",
+    "source_candidate_id": "Q:context_reading:302:1",
+    "example_word_pinyin": "àihào"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 289,
+    "level": 1,
+    "position": 0,
+    "answer": "zhōng",
+    "options": [
+      "zhōng",
+      "zhòng"
+    ],
+    "character": "中",
+    "word": "中国",
+    "answer_reading_id": "中:zhōng",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:289:0",
+    "english": "China",
+    "feedback_en": "中 is zhōng in 中国; it is zhòng in 中奖.",
+    "source_candidate_id": "Q:context_reading:289:0",
+    "example_word_pinyin": "Zhōngguó"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 101,
+    "level": 1,
+    "position": 0,
+    "answer": "kàn",
+    "options": [
+      "kàn",
+      "kān"
+    ],
+    "character": "看",
+    "word": "看见",
+    "answer_reading_id": "看:kàn",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:101:0",
+    "english": "to see",
+    "feedback_en": "看 is kàn in 看见; it is kān in 看守.",
+    "source_candidate_id": "Q:context_reading:101:0",
+    "example_word_pinyin": "kànjiàn"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 186,
+    "level": 1,
+    "position": 1,
+    "answer": "jiān",
+    "options": [
+      "jiān",
+      "jiàn"
+    ],
+    "character": "间",
+    "word": "时间",
+    "answer_reading_id": "间:jiān",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:186:1",
+    "english": "time",
+    "feedback_en": "间 is jiān in 时间; it is jiàn in 间隔.",
+    "source_candidate_id": "Q:context_reading:186:1",
+    "example_word_pinyin": "shíjiān"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 96,
+    "level": 1,
+    "position": 0,
+    "answer": "jué",
+    "options": [
+      "jué",
+      "jiào"
+    ],
+    "character": "觉",
+    "word": "觉得",
+    "answer_reading_id": "觉:jué",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:96:0",
+    "english": "to feel; to think",
+    "feedback_en": "觉 is jué in 觉得; it is jiào in 睡觉.",
+    "source_candidate_id": "Q:context_reading:96:0",
+    "example_word_pinyin": "juéde"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 195,
+    "level": 1,
+    "position": 1,
+    "answer": "jiào",
+    "options": [
+      "jiào",
+      "jué"
+    ],
+    "character": "觉",
+    "word": "睡觉",
+    "answer_reading_id": "觉:jiào",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:195:1",
+    "english": "to sleep",
+    "feedback_en": "觉 is jiào in 睡觉; it is jué in 觉得.",
+    "source_candidate_id": "Q:context_reading:195:1",
+    "example_word_pinyin": "shuìjiào"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 157,
+    "level": 1,
+    "position": 0,
+    "answer": "pián",
+    "options": [
+      "pián",
+      "biàn"
+    ],
+    "character": "便",
+    "word": "便宜",
+    "answer_reading_id": "便:pián",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:157:0",
+    "english": "cheap; inexpensive",
+    "feedback_en": "便 is pián in 便宜; it is biàn in 方便.",
+    "source_candidate_id": "Q:context_reading:157:0",
+    "example_word_pinyin": "piányi"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 619,
+    "level": 3,
+    "position": 1,
+    "answer": "biàn",
+    "options": [
+      "biàn",
+      "pián"
+    ],
+    "character": "便",
+    "word": "方便",
+    "answer_reading_id": "便:biàn",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:619:1",
+    "english": "convenient",
+    "feedback_en": "便 is biàn in 方便; it is pián in 便宜.",
+    "source_candidate_id": "Q:context_reading:619:1",
+    "example_word_pinyin": "fāngbiàn"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 57,
+    "level": 1,
+    "position": 1,
+    "answer": "xìng",
+    "options": [
+      "xìng",
+      "xīng"
+    ],
+    "character": "兴",
+    "word": "高兴",
+    "answer_reading_id": "兴:xìng",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:57:1",
+    "english": "happy",
+    "feedback_en": "兴 is xìng in 高兴; it is xīng in 兴奋.",
+    "source_candidate_id": "Q:context_reading:57:1",
+    "example_word_pinyin": "gāoxìng"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 385,
+    "level": 2,
+    "position": 1,
+    "answer": "lè",
+    "options": [
+      "lè",
+      "yuè"
+    ],
+    "character": "乐",
+    "word": "快乐",
+    "answer_reading_id": "乐:lè",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:385:1",
+    "english": "happy",
+    "feedback_en": "乐 is lè in 快乐; it is yuè in 音乐.",
+    "source_candidate_id": "Q:context_reading:385:1",
+    "example_word_pinyin": "kuàilè"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 935,
+    "level": 3,
+    "position": 1,
+    "answer": "yuè",
+    "options": [
+      "yuè",
+      "lè"
+    ],
+    "character": "乐",
+    "word": "音乐",
+    "answer_reading_id": "乐:yuè",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:935:1",
+    "english": "music",
+    "feedback_en": "乐 is yuè in 音乐; it is lè in 快乐.",
+    "source_candidate_id": "Q:context_reading:935:1",
+    "example_word_pinyin": "yīnyuè"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 368,
+    "level": 2,
+    "position": 0,
+    "answer": "jiào",
+    "options": [
+      "jiào",
+      "jiāo"
+    ],
+    "character": "教",
+    "word": "教室",
+    "answer_reading_id": "教:jiào",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:368:0",
+    "english": "classroom",
+    "feedback_en": "教 is jiào in 教室; it is jiāo in 教书.",
+    "source_candidate_id": "Q:context_reading:368:0",
+    "example_word_pinyin": "jiàoshì"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 352,
+    "level": 2,
+    "position": 0,
+    "answer": "hái",
+    "options": [
+      "hái",
+      "huán"
+    ],
+    "character": "还",
+    "word": "还是",
+    "answer_reading_id": "还:hái",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:352:0",
+    "english": "or; still",
+    "feedback_en": "还 is hái in 还是; it is huán in 还钱.",
+    "source_candidate_id": "Q:context_reading:352:0",
+    "example_word_pinyin": "háishi"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 454,
+    "level": 2,
+    "position": 0,
+    "answer": "wèi",
+    "options": [
+      "wèi",
+      "wéi"
+    ],
+    "character": "为",
+    "word": "为什么",
+    "answer_reading_id": "为:wèi",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:454:0",
+    "english": "why",
+    "feedback_en": "为 is wèi in 为什么; it is wéi in 认为.",
+    "source_candidate_id": "Q:context_reading:454:0",
+    "example_word_pinyin": "wèi shénme"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 816,
+    "level": 3,
+    "position": 1,
+    "answer": "wéi",
+    "options": [
+      "wéi",
+      "wèi"
+    ],
+    "character": "为",
+    "word": "认为",
+    "answer_reading_id": "为:wéi",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:816:1",
+    "english": "to think; to consider",
+    "feedback_en": "为 is wéi in 认为; it is wèi in 为了.",
+    "source_candidate_id": "Q:context_reading:816:1",
+    "example_word_pinyin": "rènwéi"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 543,
+    "level": 3,
+    "position": 1,
+    "answer": "xíng",
+    "options": [
+      "xíng",
+      "háng"
+    ],
+    "character": "行",
+    "word": "不行",
+    "answer_reading_id": "行:xíng",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:543:1",
+    "english": "not okay; not possible",
+    "feedback_en": "行 is xíng in 不行; it is háng in 银行.",
+    "source_candidate_id": "Q:context_reading:543:1",
+    "example_word_pinyin": "bùxíng"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 936,
+    "level": 3,
+    "position": 1,
+    "answer": "háng",
+    "options": [
+      "háng",
+      "xíng"
+    ],
+    "character": "行",
+    "word": "银行",
+    "answer_reading_id": "行:háng",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:936:1",
+    "english": "bank",
+    "feedback_en": "行 is háng in 银行; it is xíng in 不行.",
+    "source_candidate_id": "Q:context_reading:936:1",
+    "example_word_pinyin": "yínháng"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 900,
+    "level": 3,
+    "position": 1,
+    "answer": "zhǎng",
+    "options": [
+      "zhǎng",
+      "cháng"
+    ],
+    "character": "长",
+    "word": "校长",
+    "answer_reading_id": "长:zhǎng",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:900:1",
+    "english": "school principal",
+    "feedback_en": "长 is zhǎng in 校长; it is cháng in 长短.",
+    "source_candidate_id": "Q:context_reading:900:1",
+    "example_word_pinyin": "xiàozhǎng"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 985,
+    "level": 3,
+    "position": 0,
+    "answer": "zhòng",
+    "options": [
+      "zhòng",
+      "chóng"
+    ],
+    "character": "重",
+    "word": "重要",
+    "answer_reading_id": "重:zhòng",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:985:0",
+    "english": "important",
+    "feedback_en": "重 is zhòng in 重要; it is chóng in 重新.",
+    "source_candidate_id": "Q:context_reading:985:0",
+    "example_word_pinyin": "zhòngyào"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 892,
+    "level": 3,
+    "position": 0,
+    "answer": "xiāng",
+    "options": [
+      "xiāng",
+      "xiàng"
+    ],
+    "character": "相",
+    "word": "相信",
+    "answer_reading_id": "相:xiāng",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:892:0",
+    "english": "to believe",
+    "feedback_en": "相 is xiāng in 相信; it is xiàng in 照相.",
+    "source_candidate_id": "Q:context_reading:892:0",
+    "example_word_pinyin": "xiāngxìn"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 973,
+    "level": 3,
+    "position": 1,
+    "answer": "xiàng",
+    "options": [
+      "xiàng",
+      "xiāng"
+    ],
+    "character": "相",
+    "word": "照相",
+    "answer_reading_id": "相:xiàng",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:973:1",
+    "english": "to take a photograph",
+    "feedback_en": "相 is xiàng in 照相; it is xiāng in 相信.",
+    "source_candidate_id": "Q:context_reading:973:1",
+    "example_word_pinyin": "zhàoxiàng"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 739,
+    "level": 3,
+    "position": 1,
+    "answer": "tiáo",
+    "options": [
+      "tiáo",
+      "diào"
+    ],
+    "character": "调",
+    "word": "空调",
+    "answer_reading_id": "调:tiáo",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:739:1",
+    "english": "air conditioner",
+    "feedback_en": "调 is tiáo in 空调; it is diào in 调查.",
+    "source_candidate_id": "Q:context_reading:739:1",
+    "example_word_pinyin": "kōngtiáo"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 843,
+    "level": 3,
+    "position": 0,
+    "answer": "shù",
+    "options": [
+      "shù",
+      "shǔ"
+    ],
+    "character": "数",
+    "word": "数学",
+    "answer_reading_id": "数:shù",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:843:0",
+    "english": "mathematics",
+    "feedback_en": "数 is shù in 数学; it is shǔ in 数数.",
+    "source_candidate_id": "Q:context_reading:843:0",
+    "example_word_pinyin": "shùxué"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 625,
+    "level": 3,
+    "position": 1,
+    "answer": "jià",
+    "options": [
+      "jià",
+      "jiǎ"
+    ],
+    "character": "假",
+    "word": "放假",
+    "answer_reading_id": "假:jià",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:625:1",
+    "english": "to have a holiday",
+    "feedback_en": "假 is jià in 放假; it is jiǎ in 假话.",
+    "source_candidate_id": "Q:context_reading:625:1",
+    "example_word_pinyin": "fàngjià"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 688,
+    "level": 3,
+    "position": 0,
+    "answer": "jī",
+    "options": [
+      "jī",
+      "jǐ"
+    ],
+    "character": "几",
+    "word": "几乎",
+    "answer_reading_id": "几:jī",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:688:0",
+    "english": "almost",
+    "feedback_en": "几 is jī in 几乎; it is jǐ in 几个.",
+    "source_candidate_id": "Q:context_reading:688:0",
+    "example_word_pinyin": "jīhū"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 636,
+    "level": 3,
+    "position": 0,
+    "answer": "gān",
+    "options": [
+      "gān",
+      "gàn"
+    ],
+    "character": "干",
+    "word": "干净",
+    "answer_reading_id": "干:gān",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:636:0",
+    "english": "clean",
+    "feedback_en": "干 is gān in 干净; it is gàn in 干活.",
+    "source_candidate_id": "Q:context_reading:636:0",
+    "example_word_pinyin": "gānjìng"
+  },
+  {
+    "type": "context_reading",
+    "word_id": 969,
+    "level": 3,
+    "position": 0,
+    "answer": "zháo",
+    "options": [
+      "zháo",
+      "zhuó"
+    ],
+    "character": "着",
+    "word": "着急",
+    "answer_reading_id": "着:zháo",
+    "status": "editorial_selected_classroom_pilot",
+    "id": "Q:context_reading:969:0",
+    "english": "anxious; worried",
+    "feedback_en": "着 is zháo in 着急; it is zhuó in 着陆.",
+    "source_candidate_id": "Q:context_reading:969:0",
+    "example_word_pinyin": "zháojí"
+  }
+]

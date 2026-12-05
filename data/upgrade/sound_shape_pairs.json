@@ -1,0 +1,5155 @@
+[
+  {
+    "characters": [
+      "人",
+      "入"
+    ],
+    "group_ids": [
+      "S003"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "人",
+      "八"
+    ],
+    "group_ids": [
+      "S003"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "子",
+      "了"
+    ],
+    "group_ids": [
+      "S041"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "大",
+      "太"
+    ],
+    "group_ids": [
+      "S010"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "大",
+      "犬"
+    ],
+    "group_ids": [
+      "S010"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "力",
+      "刀"
+    ],
+    "group_ids": [
+      "S040"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "无",
+      "元"
+    ],
+    "group_ids": [
+      "S221"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "手",
+      "毛"
+    ],
+    "group_ids": [
+      "S045"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "意",
+      "音"
+    ],
+    "group_ids": [
+      "S134"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "自",
+      "白"
+    ],
+    "group_ids": [
+      "S012"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "自",
+      "百"
+    ],
+    "group_ids": [
+      "S012"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "体",
+      "休"
+    ],
+    "group_ids": [
+      "S016"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "用",
+      "月"
+    ],
+    "group_ids": [
+      "S069"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "重",
+      "童"
+    ],
+    "group_ids": [
+      "S139"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "理",
+      "埋"
+    ],
+    "group_ids": [
+      "S140"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "理",
+      "狸"
+    ],
+    "group_ids": [
+      "S142"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "insufficient_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "天",
+      "夫"
+    ],
+    "group_ids": [
+      "S015"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "开",
+      "井"
+    ],
+    "group_ids": [
+      "S049"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "情",
+      "清"
+    ],
+    "group_ids": [
+      "S007"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "情",
+      "请"
+    ],
+    "group_ids": [
+      "S007"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "情",
+      "睛"
+    ],
+    "group_ids": [
+      "S007"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "情",
+      "晴"
+    ],
+    "group_ids": [
+      "S007"
+    ],
+    "shared_toned_pinyin": [
+      "qíng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "合",
+      "舍"
+    ],
+    "group_ids": [
+      "S239"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "合",
+      "谷"
+    ],
+    "group_ids": [
+      "S238"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "于",
+      "干"
+    ],
+    "group_ids": [
+      "S014"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "于",
+      "千"
+    ],
+    "group_ids": [
+      "S014"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "于",
+      "亏"
+    ],
+    "group_ids": [
+      "S083"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "会",
+      "绘"
+    ],
+    "group_ids": [
+      "S246"
+    ],
+    "shared_toned_pinyin": [
+      "huì"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "同",
+      "周"
+    ],
+    "group_ids": [
+      "S070"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "风",
+      "凤"
+    ],
+    "group_ids": [
+      "S052"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "见",
+      "贝"
+    ],
+    "group_ids": [
+      "S073"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "日",
+      "目"
+    ],
+    "group_ids": [
+      "S004"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "名",
+      "各"
+    ],
+    "group_ids": [
+      "S227"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "主",
+      "王"
+    ],
+    "group_ids": [
+      "S013"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "主",
+      "玉"
+    ],
+    "group_ids": [
+      "S013"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "车",
+      "东"
+    ],
+    "group_ids": [
+      "S059"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "本",
+      "术"
+    ],
+    "group_ids": [
+      "S009"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "本",
+      "木"
+    ],
+    "group_ids": [
+      "S009"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "路",
+      "露"
+    ],
+    "group_ids": [
+      "S228"
+    ],
+    "shared_toned_pinyin": [
+      "lù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "路",
+      "略"
+    ],
+    "group_ids": [
+      "S229"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "电",
+      "申"
+    ],
+    "group_ids": [
+      "S056"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "失",
+      "矢"
+    ],
+    "group_ids": [
+      "S063"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "正",
+      "止"
+    ],
+    "group_ids": [
+      "S043"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "入",
+      "八"
+    ],
+    "group_ids": [
+      "S003"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "海",
+      "悔"
+    ],
+    "group_ids": [
+      "S131"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "海",
+      "梅"
+    ],
+    "group_ids": [
+      "S131"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "目",
+      "且"
+    ],
+    "group_ids": [
+      "S074"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "火",
+      "灭"
+    ],
+    "group_ids": [
+      "S147"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "间",
+      "问"
+    ],
+    "group_ids": [
+      "S037"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "间",
+      "闻"
+    ],
+    "group_ids": [
+      "S025"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "间",
+      "闲"
+    ],
+    "group_ids": [
+      "S025"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "间",
+      "闭"
+    ],
+    "group_ids": [
+      "S025"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "受",
+      "授"
+    ],
+    "group_ids": [
+      "S127"
+    ],
+    "shared_toned_pinyin": [
+      "shòu"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "向",
+      "尚"
+    ],
+    "group_ids": [
+      "S071"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "向",
+      "句"
+    ],
+    "group_ids": [
+      "S072"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "反",
+      "友"
+    ],
+    "group_ids": [
+      "S048"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "运",
+      "远"
+    ],
+    "group_ids": [
+      "S222"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "安",
+      "妄"
+    ],
+    "group_ids": [
+      "S214"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "干",
+      "千"
+    ],
+    "group_ids": [
+      "S014"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "干",
+      "汗"
+    ],
+    "group_ids": [
+      "S165"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "容",
+      "客"
+    ],
+    "group_ids": [
+      "S230"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "容",
+      "溶"
+    ],
+    "group_ids": [
+      "S232"
+    ],
+    "shared_toned_pinyin": [
+      "róng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "乐",
+      "东"
+    ],
+    "group_ids": [
+      "S060"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "特",
+      "持"
+    ],
+    "group_ids": [
+      "S022"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "特",
+      "待"
+    ],
+    "group_ids": [
+      "S022"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "客",
+      "额"
+    ],
+    "group_ids": [
+      "S231"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "告",
+      "造"
+    ],
+    "group_ids": [
+      "S225"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "记",
+      "纪"
+    ],
+    "group_ids": [
+      "S155"
+    ],
+    "shared_toned_pinyin": [
+      "jì"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "区",
+      "凶"
+    ],
+    "group_ids": [
+      "S051"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "区",
+      "匹"
+    ],
+    "group_ids": [
+      "S255"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "直",
+      "真"
+    ],
+    "group_ids": [
+      "S076"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "直",
+      "置"
+    ],
+    "group_ids": [
+      "S177"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "在",
+      "左"
+    ],
+    "group_ids": [
+      "S047"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "示",
+      "未"
+    ],
+    "group_ids": [
+      "S084"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "字",
+      "宇"
+    ],
+    "group_ids": [
+      "S210"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "次",
+      "吹"
+    ],
+    "group_ids": [
+      "S253"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "就",
+      "尤"
+    ],
+    "group_ids": [
+      "S198"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "历",
+      "厉"
+    ],
+    "group_ids": [
+      "S024"
+    ],
+    "shared_toned_pinyin": [
+      "lì"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "惊",
+      "京"
+    ],
+    "group_ids": [
+      "S196"
+    ],
+    "shared_toned_pinyin": [
+      "jīng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "惊",
+      "鲸"
+    ],
+    "group_ids": [
+      "S197"
+    ],
+    "shared_toned_pinyin": [
+      "jīng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "切",
+      "初"
+    ],
+    "group_ids": [
+      "S023"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "职",
+      "积"
+    ],
+    "group_ids": [
+      "S186"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "识",
+      "织"
+    ],
+    "group_ids": [
+      "S185"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "问",
+      "闪"
+    ],
+    "group_ids": [
+      "S104"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "清",
+      "请"
+    ],
+    "group_ids": [
+      "S007"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "清",
+      "睛"
+    ],
+    "group_ids": [
+      "S007"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "清",
+      "晴"
+    ],
+    "group_ids": [
+      "S007"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "管",
+      "官"
+    ],
+    "group_ids": [
+      "S080"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "管",
+      "馆"
+    ],
+    "group_ids": [
+      "S080"
+    ],
+    "shared_toned_pinyin": [
+      "guǎn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "密",
+      "蜜"
+    ],
+    "group_ids": [
+      "S027"
+    ],
+    "shared_toned_pinyin": [
+      "mì"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "消",
+      "销"
+    ],
+    "group_ids": [
+      "S115"
+    ],
+    "shared_toned_pinyin": [
+      "xiāo"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "消",
+      "稍"
+    ],
+    "group_ids": [
+      "S115"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "消",
+      "俏"
+    ],
+    "group_ids": [
+      "S115"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "消",
+      "梢"
+    ],
+    "group_ids": [
+      "S115"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "折",
+      "拆"
+    ],
+    "group_ids": [
+      "S019"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "折",
+      "祈"
+    ],
+    "group_ids": [
+      "S086"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "形",
+      "型"
+    ],
+    "group_ids": [
+      "S168"
+    ],
+    "shared_toned_pinyin": [
+      "xíng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "白",
+      "百"
+    ],
+    "group_ids": [
+      "S012"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "活",
+      "阔"
+    ],
+    "group_ids": [
+      "S101"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "连",
+      "莲"
+    ],
+    "group_ids": [
+      "S223"
+    ],
+    "shared_toned_pinyin": [
+      "lián"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "免",
+      "兔"
+    ],
+    "group_ids": [
+      "S038"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "义",
+      "议"
+    ],
+    "group_ids": [
+      "S144"
+    ],
+    "shared_toned_pinyin": [
+      "yì"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "义",
+      "仪"
+    ],
+    "group_ids": [
+      "S144"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "果",
+      "里"
+    ],
+    "group_ids": [
+      "S057"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "议",
+      "仪"
+    ],
+    "group_ids": [
+      "S144"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "议",
+      "蚁"
+    ],
+    "group_ids": [
+      "S145"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "防",
+      "访"
+    ],
+    "group_ids": [
+      "S151"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "防",
+      "纺"
+    ],
+    "group_ids": [
+      "S151"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "非",
+      "匪"
+    ],
+    "group_ids": [
+      "S261"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "持",
+      "待"
+    ],
+    "group_ids": [
+      "S022"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "境",
+      "镜"
+    ],
+    "group_ids": [
+      "S136"
+    ],
+    "shared_toned_pinyin": [
+      "jìng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "销",
+      "稍"
+    ],
+    "group_ids": [
+      "S115"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "销",
+      "俏"
+    ],
+    "group_ids": [
+      "S115"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "销",
+      "梢"
+    ],
+    "group_ids": [
+      "S115"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "谈",
+      "淡"
+    ],
+    "group_ids": [
+      "S146"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "限",
+      "陷"
+    ],
+    "group_ids": [
+      "S099"
+    ],
+    "shared_toned_pinyin": [
+      "xiàn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "请",
+      "睛"
+    ],
+    "group_ids": [
+      "S007"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "请",
+      "晴"
+    ],
+    "group_ids": [
+      "S007"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "士",
+      "土"
+    ],
+    "group_ids": [
+      "S002"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "优",
+      "忧"
+    ],
+    "group_ids": [
+      "S200"
+    ],
+    "shared_toned_pinyin": [
+      "yōu"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "优",
+      "扰"
+    ],
+    "group_ids": [
+      "S199"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "古",
+      "舌"
+    ],
+    "group_ids": [
+      "S050"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "战",
+      "占"
+    ],
+    "group_ids": [
+      "S036"
+    ],
+    "shared_toned_pinyin": [
+      "zhàn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "战",
+      "站"
+    ],
+    "group_ids": [
+      "S036"
+    ],
+    "shared_toned_pinyin": [
+      "zhàn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "课",
+      "裸"
+    ],
+    "group_ids": [
+      "S092"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "住",
+      "注"
+    ],
+    "group_ids": [
+      "S035"
+    ],
+    "shared_toned_pinyin": [
+      "zhù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "住",
+      "驻"
+    ],
+    "group_ids": [
+      "S035"
+    ],
+    "shared_toned_pinyin": [
+      "zhù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "住",
+      "柱"
+    ],
+    "group_ids": [
+      "S035"
+    ],
+    "shared_toned_pinyin": [
+      "zhù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "才",
+      "牙"
+    ],
+    "group_ids": [
+      "S061"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "马",
+      "乌"
+    ],
+    "group_ids": [
+      "S082"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "闻",
+      "闷"
+    ],
+    "group_ids": [
+      "S105"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "闻",
+      "闲"
+    ],
+    "group_ids": [
+      "S025"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "闻",
+      "闭"
+    ],
+    "group_ids": [
+      "S025"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "园",
+      "圆"
+    ],
+    "group_ids": [
+      "S220"
+    ],
+    "shared_toned_pinyin": [
+      "yuán"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "注",
+      "驻"
+    ],
+    "group_ids": [
+      "S035"
+    ],
+    "shared_toned_pinyin": [
+      "zhù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "注",
+      "柱"
+    ],
+    "group_ids": [
+      "S035"
+    ],
+    "shared_toned_pinyin": [
+      "zhù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "富",
+      "幅"
+    ],
+    "group_ids": [
+      "S088"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "富",
+      "福"
+    ],
+    "group_ids": [
+      "S088"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "严",
+      "亚"
+    ],
+    "group_ids": [
+      "S275"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "验",
+      "脸"
+    ],
+    "group_ids": [
+      "S248"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "值",
+      "植"
+    ],
+    "group_ids": [
+      "S176"
+    ],
+    "shared_toned_pinyin": [
+      "zhí"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "值",
+      "殖"
+    ],
+    "group_ids": [
+      "S176"
+    ],
+    "shared_toned_pinyin": [
+      "zhí"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "恶",
+      "亚"
+    ],
+    "group_ids": [
+      "S274"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "欢",
+      "欠"
+    ],
+    "group_ids": [
+      "S252"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "里",
+      "厘"
+    ],
+    "group_ids": [
+      "S141"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "忙",
+      "忘"
+    ],
+    "group_ids": [
+      "S154"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "错",
+      "借"
+    ],
+    "group_ids": [
+      "S120"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "错",
+      "措"
+    ],
+    "group_ids": [
+      "S120"
+    ],
+    "shared_toned_pinyin": [
+      "cuò"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "酒",
+      "洒"
+    ],
+    "group_ids": [
+      "S020"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "案",
+      "按"
+    ],
+    "group_ids": [
+      "S215"
+    ],
+    "shared_toned_pinyin": [
+      "àn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "具",
+      "且"
+    ],
+    "group_ids": [
+      "S075"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "具",
+      "俱"
+    ],
+    "group_ids": [
+      "S077"
+    ],
+    "shared_toned_pinyin": [
+      "jù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "牌",
+      "碑"
+    ],
+    "group_ids": [
+      "S263"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "牌",
+      "脾"
+    ],
+    "group_ids": [
+      "S263"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "幸",
+      "辛"
+    ],
+    "group_ids": [
+      "S137"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "幸",
+      "羊"
+    ],
+    "group_ids": [
+      "S138"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "石",
+      "右"
+    ],
+    "group_ids": [
+      "S046"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "占",
+      "站"
+    ],
+    "group_ids": [
+      "S036"
+    ],
+    "shared_toned_pinyin": [
+      "zhàn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "官",
+      "馆"
+    ],
+    "group_ids": [
+      "S080"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "核",
+      "骇"
+    ],
+    "group_ids": [
+      "S194"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "完",
+      "玩"
+    ],
+    "group_ids": [
+      "S218"
+    ],
+    "shared_toned_pinyin": [
+      "wán"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "练",
+      "炼"
+    ],
+    "group_ids": [
+      "S021"
+    ],
+    "shared_toned_pinyin": [
+      "liàn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "订",
+      "钉"
+    ],
+    "group_ids": [
+      "S157"
+    ],
+    "shared_toned_pinyin": [
+      "dìng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "订",
+      "盯"
+    ],
+    "group_ids": [
+      "S157"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "即",
+      "既"
+    ],
+    "group_ids": [
+      "S081"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "险",
+      "检"
+    ],
+    "group_ids": [
+      "S247"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "险",
+      "脸"
+    ],
+    "group_ids": [
+      "S251"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "险",
+      "俭"
+    ],
+    "group_ids": [
+      "S247"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "险",
+      "捡"
+    ],
+    "group_ids": [
+      "S247"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "由",
+      "申"
+    ],
+    "group_ids": [
+      "S055",
+      "S054"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "由",
+      "田"
+    ],
+    "group_ids": [
+      "S055"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "由",
+      "甲"
+    ],
+    "group_ids": [
+      "S055",
+      "S054"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "裁",
+      "载"
+    ],
+    "group_ids": [
+      "S169"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "裁",
+      "截"
+    ],
+    "group_ids": [
+      "S171"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "裁",
+      "栽"
+    ],
+    "group_ids": [
+      "S169"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "幕",
+      "墓"
+    ],
+    "group_ids": [
+      "S112"
+    ],
+    "shared_toned_pinyin": [
+      "mù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "幕",
+      "慕"
+    ],
+    "group_ids": [
+      "S112"
+    ],
+    "shared_toned_pinyin": [
+      "mù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "幕",
+      "募"
+    ],
+    "group_ids": [
+      "S112"
+    ],
+    "shared_toned_pinyin": [
+      "mù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "幕",
+      "暮"
+    ],
+    "group_ids": [
+      "S112"
+    ],
+    "shared_toned_pinyin": [
+      "mù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "守",
+      "寸"
+    ],
+    "group_ids": [
+      "S212"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "守",
+      "宇"
+    ],
+    "group_ids": [
+      "S211"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "俗",
+      "欲"
+    ],
+    "group_ids": [
+      "S235"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "俗",
+      "裕"
+    ],
+    "group_ids": [
+      "S237"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "玩",
+      "顽"
+    ],
+    "group_ids": [
+      "S219"
+    ],
+    "shared_toned_pinyin": [
+      "wán"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "休",
+      "沐"
+    ],
+    "group_ids": [
+      "S160"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "概",
+      "慨"
+    ],
+    "group_ids": [
+      "S029"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "根",
+      "跟"
+    ],
+    "group_ids": [
+      "S098"
+    ],
+    "shared_toned_pinyin": [
+      "gēn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "更",
+      "吏"
+    ],
+    "group_ids": [
+      "S065"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "术",
+      "木"
+    ],
+    "group_ids": [
+      "S009"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "责",
+      "青"
+    ],
+    "group_ids": [
+      "S079"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "未",
+      "末"
+    ],
+    "group_ids": [
+      "S001"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "太",
+      "犬"
+    ],
+    "group_ids": [
+      "S010"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "跑",
+      "抱"
+    ],
+    "group_ids": [
+      "S032"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "跑",
+      "泡"
+    ],
+    "group_ids": [
+      "S032"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "跑",
+      "炮"
+    ],
+    "group_ids": [
+      "S032"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "答",
+      "塔"
+    ],
+    "group_ids": [
+      "S242"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "检",
+      "俭"
+    ],
+    "group_ids": [
+      "S247"
+    ],
+    "shared_toned_pinyin": [
+      "jiǎn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "检",
+      "剑"
+    ],
+    "group_ids": [
+      "S249"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "检",
+      "捡"
+    ],
+    "group_ids": [
+      "S247"
+    ],
+    "shared_toned_pinyin": [
+      "jiǎn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "暖",
+      "缓"
+    ],
+    "group_ids": [
+      "S126"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "社",
+      "杜"
+    ],
+    "group_ids": [
+      "S163"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "醒",
+      "腥"
+    ],
+    "group_ids": [
+      "S122"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "组",
+      "阻"
+    ],
+    "group_ids": [
+      "S089"
+    ],
+    "shared_toned_pinyin": [
+      "zǔ"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "组",
+      "祖"
+    ],
+    "group_ids": [
+      "S089"
+    ],
+    "shared_toned_pinyin": [
+      "zǔ"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "组",
+      "租"
+    ],
+    "group_ids": [
+      "S089"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "龙",
+      "尤"
+    ],
+    "group_ids": [
+      "S201"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "龙",
+      "庞"
+    ],
+    "group_ids": [
+      "S205"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "阻",
+      "祖"
+    ],
+    "group_ids": [
+      "S089"
+    ],
+    "shared_toned_pinyin": [
+      "zǔ"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "阻",
+      "租"
+    ],
+    "group_ids": [
+      "S089"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "悲",
+      "辈"
+    ],
+    "group_ids": [
+      "S262"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "妙",
+      "秒"
+    ],
+    "group_ids": [
+      "S149"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "透",
+      "诱"
+    ],
+    "group_ids": [
+      "S190"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "谋",
+      "某"
+    ],
+    "group_ids": [
+      "S133"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "卖",
+      "买"
+    ],
+    "group_ids": [
+      "S006"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "借",
+      "措"
+    ],
+    "group_ids": [
+      "S120"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "凉",
+      "谅"
+    ],
+    "group_ids": [
+      "S195"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "凉",
+      "晾"
+    ],
+    "group_ids": [
+      "S195"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "博",
+      "搏"
+    ],
+    "group_ids": [
+      "S266"
+    ],
+    "shared_toned_pinyin": [
+      "bó"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "博",
+      "膊"
+    ],
+    "group_ids": [
+      "S266"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "insufficient_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "祖",
+      "租"
+    ],
+    "group_ids": [
+      "S089"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "辩",
+      "辨"
+    ],
+    "group_ids": [
+      "S008"
+    ],
+    "shared_toned_pinyin": [
+      "biàn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "辩",
+      "瓣"
+    ],
+    "group_ids": [
+      "S008"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "辩",
+      "辫"
+    ],
+    "group_ids": [
+      "S008"
+    ],
+    "shared_toned_pinyin": [
+      "biàn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "闷",
+      "闹"
+    ],
+    "group_ids": [
+      "S103"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "都",
+      "堵"
+    ],
+    "group_ids": [
+      "S179"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "都",
+      "赌"
+    ],
+    "group_ids": [
+      "S179"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "都",
+      "睹"
+    ],
+    "group_ids": [
+      "S179"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "已",
+      "己"
+    ],
+    "group_ids": [
+      "S005"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "瓜",
+      "爪"
+    ],
+    "group_ids": [
+      "S124"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "沙",
+      "纱"
+    ],
+    "group_ids": [
+      "S150"
+    ],
+    "shared_toned_pinyin": [
+      "shā"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "烧",
+      "绕"
+    ],
+    "group_ids": [
+      "S034"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "烧",
+      "晓"
+    ],
+    "group_ids": [
+      "S034"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "烧",
+      "浇"
+    ],
+    "group_ids": [
+      "S034"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "束",
+      "柬"
+    ],
+    "group_ids": [
+      "S058"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "抱",
+      "泡"
+    ],
+    "group_ids": [
+      "S032"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "抱",
+      "炮"
+    ],
+    "group_ids": [
+      "S032"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "抱",
+      "袍"
+    ],
+    "group_ids": [
+      "S091"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "幅",
+      "福"
+    ],
+    "group_ids": [
+      "S088"
+    ],
+    "shared_toned_pinyin": [
+      "fú"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "申",
+      "田"
+    ],
+    "group_ids": [
+      "S055"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "申",
+      "甲"
+    ],
+    "group_ids": [
+      "S055",
+      "S054"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "惜",
+      "昔"
+    ],
+    "group_ids": [
+      "S121"
+    ],
+    "shared_toned_pinyin": [
+      "xī"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "著",
+      "煮"
+    ],
+    "group_ids": [
+      "S180"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "仿",
+      "访"
+    ],
+    "group_ids": [
+      "S153"
+    ],
+    "shared_toned_pinyin": [
+      "fǎng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "访",
+      "纺"
+    ],
+    "group_ids": [
+      "S151"
+    ],
+    "shared_toned_pinyin": [
+      "fǎng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "均",
+      "钧"
+    ],
+    "group_ids": [
+      "S095"
+    ],
+    "shared_toned_pinyin": [
+      "jūn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "绕",
+      "晓"
+    ],
+    "group_ids": [
+      "S034"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "绕",
+      "浇"
+    ],
+    "group_ids": [
+      "S034"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "搜",
+      "瘦"
+    ],
+    "group_ids": [
+      "S128"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "搜",
+      "艘"
+    ],
+    "group_ids": [
+      "S128"
+    ],
+    "shared_toned_pinyin": [
+      "sōu"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "搜",
+      "嫂"
+    ],
+    "group_ids": [
+      "S129"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "闲",
+      "闭"
+    ],
+    "group_ids": [
+      "S025"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "载",
+      "戴"
+    ],
+    "group_ids": [
+      "S170"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "载",
+      "栽"
+    ],
+    "group_ids": [
+      "S169"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "拔",
+      "拨"
+    ],
+    "group_ids": [
+      "S018"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "孤",
+      "狐"
+    ],
+    "group_ids": [
+      "S123"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "恰",
+      "拾"
+    ],
+    "group_ids": [
+      "S240"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "恰",
+      "洽"
+    ],
+    "group_ids": [
+      "S240",
+      "S241"
+    ],
+    "shared_toned_pinyin": [
+      "qià"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "衰",
+      "衷"
+    ],
+    "group_ids": [
+      "S090"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "衰",
+      "哀"
+    ],
+    "group_ids": [
+      "S090"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "田",
+      "甲"
+    ],
+    "group_ids": [
+      "S055"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "王",
+      "玉"
+    ],
+    "group_ids": [
+      "S013"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "墓",
+      "慕"
+    ],
+    "group_ids": [
+      "S112"
+    ],
+    "shared_toned_pinyin": [
+      "mù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "墓",
+      "募"
+    ],
+    "group_ids": [
+      "S112"
+    ],
+    "shared_toned_pinyin": [
+      "mù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "墓",
+      "暮"
+    ],
+    "group_ids": [
+      "S112"
+    ],
+    "shared_toned_pinyin": [
+      "mù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "宗",
+      "崇"
+    ],
+    "group_ids": [
+      "S085"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "牛",
+      "午"
+    ],
+    "group_ids": [
+      "S039"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "脸",
+      "敛"
+    ],
+    "group_ids": [
+      "S250"
+    ],
+    "shared_toned_pinyin": [
+      "liǎn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "糖",
+      "塘"
+    ],
+    "group_ids": [
+      "S208"
+    ],
+    "shared_toned_pinyin": [
+      "táng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "银",
+      "狠"
+    ],
+    "group_ids": [
+      "S097"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "银",
+      "很"
+    ],
+    "group_ids": [
+      "S097"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "竞",
+      "竟"
+    ],
+    "group_ids": [
+      "S135"
+    ],
+    "shared_toned_pinyin": [
+      "jìng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "普",
+      "谱"
+    ],
+    "group_ids": [
+      "S271"
+    ],
+    "shared_toned_pinyin": [
+      "pǔ"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "普",
+      "晋"
+    ],
+    "group_ids": [
+      "S272"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "扰",
+      "拢"
+    ],
+    "group_ids": [
+      "S202"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "巨",
+      "距"
+    ],
+    "group_ids": [
+      "S258"
+    ],
+    "shared_toned_pinyin": [
+      "jù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "巨",
+      "拒"
+    ],
+    "group_ids": [
+      "S258"
+    ],
+    "shared_toned_pinyin": [
+      "jù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "巨",
+      "臣"
+    ],
+    "group_ids": [
+      "S257"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "媒",
+      "煤"
+    ],
+    "group_ids": [
+      "S132"
+    ],
+    "shared_toned_pinyin": [
+      "méi"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "织",
+      "帜"
+    ],
+    "group_ids": [
+      "S187"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "捕",
+      "铺"
+    ],
+    "group_ids": [
+      "S268"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "捕",
+      "哺"
+    ],
+    "group_ids": [
+      "S270"
+    ],
+    "shared_toned_pinyin": [
+      "bǔ"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "撤",
+      "澈"
+    ],
+    "group_ids": [
+      "S130"
+    ],
+    "shared_toned_pinyin": [
+      "chè"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "储",
+      "诸"
+    ],
+    "group_ids": [
+      "S181"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "搭",
+      "塔"
+    ],
+    "group_ids": [
+      "S243"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "链",
+      "莲"
+    ],
+    "group_ids": [
+      "S224"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "泡",
+      "炮"
+    ],
+    "group_ids": [
+      "S032"
+    ],
+    "shared_toned_pinyin": [
+      "pào"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "予",
+      "矛"
+    ],
+    "group_ids": [
+      "S062"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "碑",
+      "卑"
+    ],
+    "group_ids": [
+      "S265"
+    ],
+    "shared_toned_pinyin": [
+      "bēi"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "碑",
+      "脾"
+    ],
+    "group_ids": [
+      "S263"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "衷",
+      "哀"
+    ],
+    "group_ids": [
+      "S090"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "给",
+      "绘"
+    ],
+    "group_ids": [
+      "S245"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "给",
+      "哈"
+    ],
+    "group_ids": [
+      "S244"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "十",
+      "七"
+    ],
+    "group_ids": [
+      "S044"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "林",
+      "森"
+    ],
+    "group_ids": [
+      "S161"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "林",
+      "淋"
+    ],
+    "group_ids": [
+      "S162"
+    ],
+    "shared_toned_pinyin": [
+      "lín"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "桥",
+      "娇"
+    ],
+    "group_ids": [
+      "S033"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "桥",
+      "骄"
+    ],
+    "group_ids": [
+      "S033"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "桥",
+      "轿"
+    ],
+    "group_ids": [
+      "S033"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "稍",
+      "俏"
+    ],
+    "group_ids": [
+      "S115"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "稍",
+      "梢"
+    ],
+    "group_ids": [
+      "S115"
+    ],
+    "shared_toned_pinyin": [
+      "shāo"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "填",
+      "镇"
+    ],
+    "group_ids": [
+      "S174"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "填",
+      "慎"
+    ],
+    "group_ids": [
+      "S175"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "详",
+      "祥"
+    ],
+    "group_ids": [
+      "S093"
+    ],
+    "shared_toned_pinyin": [
+      "xiáng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "忆",
+      "亿"
+    ],
+    "group_ids": [
+      "S156"
+    ],
+    "shared_toned_pinyin": [
+      "yì"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "阅",
+      "悦"
+    ],
+    "group_ids": [
+      "S102"
+    ],
+    "shared_toned_pinyin": [
+      "yuè"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "宠",
+      "庞"
+    ],
+    "group_ids": [
+      "S204"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "洞",
+      "铜"
+    ],
+    "group_ids": [
+      "S031"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "洞",
+      "筒"
+    ],
+    "group_ids": [
+      "S031"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "培",
+      "倍"
+    ],
+    "group_ids": [
+      "S030"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "培",
+      "陪"
+    ],
+    "group_ids": [
+      "S030"
+    ],
+    "shared_toned_pinyin": [
+      "péi"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "培",
+      "赔"
+    ],
+    "group_ids": [
+      "S030"
+    ],
+    "shared_toned_pinyin": [
+      "péi"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "夕",
+      "勺"
+    ],
+    "group_ids": [
+      "S068"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "脆",
+      "跪"
+    ],
+    "group_ids": [
+      "S118"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "酷",
+      "酪"
+    ],
+    "group_ids": [
+      "S226"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "笼",
+      "聋"
+    ],
+    "group_ids": [
+      "S203"
+    ],
+    "shared_toned_pinyin": [
+      "lóng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "笼",
+      "垄"
+    ],
+    "group_ids": [
+      "S203"
+    ],
+    "shared_toned_pinyin": [
+      "lǒng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "铺",
+      "辅"
+    ],
+    "group_ids": [
+      "S269"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "旬",
+      "询"
+    ],
+    "group_ids": [
+      "S106"
+    ],
+    "shared_toned_pinyin": [
+      "xún"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "欲",
+      "浴"
+    ],
+    "group_ids": [
+      "S234"
+    ],
+    "shared_toned_pinyin": [
+      "yù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "欲",
+      "裕"
+    ],
+    "group_ids": [
+      "S236"
+    ],
+    "shared_toned_pinyin": [
+      "yù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "诸",
+      "绪"
+    ],
+    "group_ids": [
+      "S184"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "钉",
+      "盯"
+    ],
+    "group_ids": [
+      "S157"
+    ],
+    "shared_toned_pinyin": [
+      "dīng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "谷",
+      "浴"
+    ],
+    "group_ids": [
+      "S233"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "宁",
+      "宇"
+    ],
+    "group_ids": [
+      "S213"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "陶",
+      "淘"
+    ],
+    "group_ids": [
+      "S111"
+    ],
+    "shared_toned_pinyin": [
+      "táo"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "削",
+      "肖"
+    ],
+    "group_ids": [
+      "S116"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "喝",
+      "渴"
+    ],
+    "group_ids": [
+      "S017"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "几",
+      "凡"
+    ],
+    "group_ids": [
+      "S053"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "睛",
+      "晴"
+    ],
+    "group_ids": [
+      "S007",
+      "S026"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "康",
+      "庸"
+    ],
+    "group_ids": [
+      "S206"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "康",
+      "唐"
+    ],
+    "group_ids": [
+      "S207"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "页",
+      "贝"
+    ],
+    "group_ids": [
+      "S078"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "倍",
+      "陪"
+    ],
+    "group_ids": [
+      "S030"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "倍",
+      "赔"
+    ],
+    "group_ids": [
+      "S030"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "堵",
+      "赌"
+    ],
+    "group_ids": [
+      "S179",
+      "S182"
+    ],
+    "shared_toned_pinyin": [
+      "dǔ"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "堵",
+      "睹"
+    ],
+    "group_ids": [
+      "S179",
+      "S183"
+    ],
+    "shared_toned_pinyin": [
+      "dǔ"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "汗",
+      "旱"
+    ],
+    "group_ids": [
+      "S166"
+    ],
+    "shared_toned_pinyin": [
+      "hàn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "距",
+      "拒"
+    ],
+    "group_ids": [
+      "S258"
+    ],
+    "shared_toned_pinyin": [
+      "jù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "谅",
+      "晾"
+    ],
+    "group_ids": [
+      "S195"
+    ],
+    "shared_toned_pinyin": [
+      "liàng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "陪",
+      "赔"
+    ],
+    "group_ids": [
+      "S030"
+    ],
+    "shared_toned_pinyin": [
+      "péi"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "暑",
+      "署"
+    ],
+    "group_ids": [
+      "S178"
+    ],
+    "shared_toned_pinyin": [
+      "shǔ"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "厅",
+      "丁"
+    ],
+    "group_ids": [
+      "S158"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "秀",
+      "秃"
+    ],
+    "group_ids": [
+      "S191"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "亚",
+      "晋"
+    ],
+    "group_ids": [
+      "S273"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "亚",
+      "哑"
+    ],
+    "group_ids": [
+      "S276"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "植",
+      "殖"
+    ],
+    "group_ids": [
+      "S176"
+    ],
+    "shared_toned_pinyin": [
+      "zhí"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "叉",
+      "又"
+    ],
+    "group_ids": [
+      "S042"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "吵",
+      "炒"
+    ],
+    "group_ids": [
+      "S148"
+    ],
+    "shared_toned_pinyin": [
+      "chǎo"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "吵",
+      "抄"
+    ],
+    "group_ids": [
+      "S148"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "炒",
+      "抄"
+    ],
+    "group_ids": [
+      "S148"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "搞",
+      "稿"
+    ],
+    "group_ids": [
+      "S114"
+    ],
+    "shared_toned_pinyin": [
+      "gǎo"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "柜",
+      "拒"
+    ],
+    "group_ids": [
+      "S259"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "祸",
+      "涡"
+    ],
+    "group_ids": [
+      "S087"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "摘",
+      "滴"
+    ],
+    "group_ids": [
+      "S113"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "夹",
+      "央"
+    ],
+    "group_ids": [
+      "S066"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "刊",
+      "刑"
+    ],
+    "group_ids": [
+      "S167"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "喷",
+      "愤"
+    ],
+    "group_ids": [
+      "S172"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "淘",
+      "掏"
+    ],
+    "group_ids": [
+      "S110"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "铜",
+      "筒"
+    ],
+    "group_ids": [
+      "S031"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "辨",
+      "瓣"
+    ],
+    "group_ids": [
+      "S008"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "辨",
+      "辫"
+    ],
+    "group_ids": [
+      "S008"
+    ],
+    "shared_toned_pinyin": [
+      "biàn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "搏",
+      "膊"
+    ],
+    "group_ids": [
+      "S266"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "insufficient_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "赌",
+      "睹"
+    ],
+    "group_ids": [
+      "S179"
+    ],
+    "shared_toned_pinyin": [
+      "dǔ"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "杆",
+      "肝"
+    ],
+    "group_ids": [
+      "S164"
+    ],
+    "shared_toned_pinyin": [
+      "gān"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "俭",
+      "捡"
+    ],
+    "group_ids": [
+      "S247"
+    ],
+    "shared_toned_pinyin": [
+      "jiǎn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "匠",
+      "匹"
+    ],
+    "group_ids": [
+      "S256"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "庙",
+      "宙"
+    ],
+    "group_ids": [
+      "S209"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "丸",
+      "九"
+    ],
+    "group_ids": [
+      "S067"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "驻",
+      "柱"
+    ],
+    "group_ids": [
+      "S035"
+    ],
+    "shared_toned_pinyin": [
+      "zhù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "鸟",
+      "乌"
+    ],
+    "group_ids": [
+      "S011"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "饿",
+      "鹅"
+    ],
+    "group_ids": [
+      "S143"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "句",
+      "甸"
+    ],
+    "group_ids": [
+      "S107"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "句",
+      "苟"
+    ],
+    "group_ids": [
+      "S109"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "史",
+      "吏"
+    ],
+    "group_ids": [
+      "S064"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "碗",
+      "婉"
+    ],
+    "group_ids": [
+      "S216"
+    ],
+    "shared_toned_pinyin": [
+      "wǎn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "碗",
+      "腕"
+    ],
+    "group_ids": [
+      "S217"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "悔",
+      "梅"
+    ],
+    "group_ids": [
+      "S131"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "慕",
+      "募"
+    ],
+    "group_ids": [
+      "S112"
+    ],
+    "shared_toned_pinyin": [
+      "mù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "慕",
+      "暮"
+    ],
+    "group_ids": [
+      "S112"
+    ],
+    "shared_toned_pinyin": [
+      "mù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "脾",
+      "啤"
+    ],
+    "group_ids": [
+      "S264"
+    ],
+    "shared_toned_pinyin": [
+      "pí"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "拾",
+      "洽"
+    ],
+    "group_ids": [
+      "S240"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "稻",
+      "滔"
+    ],
+    "group_ids": [
+      "S192"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "妨",
+      "坊"
+    ],
+    "group_ids": [
+      "S152"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "insufficient_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "愤",
+      "坟"
+    ],
+    "group_ids": [
+      "S173"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "狠",
+      "很"
+    ],
+    "group_ids": [
+      "S097"
+    ],
+    "shared_toned_pinyin": [
+      "hěn"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "嫁",
+      "稼"
+    ],
+    "group_ids": [
+      "S193"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "insufficient_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "粘",
+      "沾"
+    ],
+    "group_ids": [
+      "S028"
+    ],
+    "shared_toned_pinyin": [
+      "zhān"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "伐",
+      "阀"
+    ],
+    "group_ids": [
+      "S100"
+    ],
+    "shared_toned_pinyin": [
+      "fá"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "敷",
+      "傅"
+    ],
+    "group_ids": [
+      "S267"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "insufficient_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "钩",
+      "钓"
+    ],
+    "group_ids": [
+      "S094"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "娇",
+      "骄"
+    ],
+    "group_ids": [
+      "S033"
+    ],
+    "shared_toned_pinyin": [
+      "jiāo"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "娇",
+      "轿"
+    ],
+    "group_ids": [
+      "S033"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "拘",
+      "狗"
+    ],
+    "group_ids": [
+      "S108"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "壳",
+      "壶"
+    ],
+    "group_ids": [
+      "S277"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "框",
+      "筐"
+    ],
+    "group_ids": [
+      "S260"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "蜡",
+      "腊"
+    ],
+    "group_ids": [
+      "S119"
+    ],
+    "shared_toned_pinyin": [
+      "là"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "募",
+      "暮"
+    ],
+    "group_ids": [
+      "S112"
+    ],
+    "shared_toned_pinyin": [
+      "mù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "晓",
+      "浇"
+    ],
+    "group_ids": [
+      "S034"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "绣",
+      "锈"
+    ],
+    "group_ids": [
+      "S189"
+    ],
+    "shared_toned_pinyin": [
+      "xiù"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "踢",
+      "锡"
+    ],
+    "group_ids": [
+      "S096"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "爬",
+      "爪"
+    ],
+    "group_ids": [
+      "S125"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "瘦",
+      "艘"
+    ],
+    "group_ids": [
+      "S128"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "骄",
+      "轿"
+    ],
+    "group_ids": [
+      "S033"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "欧",
+      "殴"
+    ],
+    "group_ids": [
+      "S254"
+    ],
+    "shared_toned_pinyin": [
+      "ōu"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "悄",
+      "俏"
+    ],
+    "group_ids": [
+      "S117"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "瓣",
+      "辫"
+    ],
+    "group_ids": [
+      "S008"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "丁",
+      "叮"
+    ],
+    "group_ids": [
+      "S159"
+    ],
+    "shared_toned_pinyin": [
+      "dīng"
+    ],
+    "relation": "shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "聋",
+      "垄"
+    ],
+    "group_ids": [
+      "S203"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "俏",
+      "梢"
+    ],
+    "group_ids": [
+      "S115"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "no_shared_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  },
+  {
+    "characters": [
+      "绳",
+      "蝇"
+    ],
+    "group_ids": [
+      "S188"
+    ],
+    "shared_toned_pinyin": [],
+    "relation": "insufficient_observed_reading",
+    "status": "shape_candidate_not_exhaustive"
+  }
+]

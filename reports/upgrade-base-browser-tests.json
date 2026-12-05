@@ -1,0 +1,339 @@
+{
+  "browser": "158.0.8127.108",
+  "url": "http://127.0.0.1:8770/hsk-hanzi-tree/",
+  "testedAt": "2026-12-05T02:48:01.003Z",
+  "ranges": [
+    {
+      "lo": 1,
+      "hi": 1,
+      "characters": 248,
+      "words": 300,
+      "links": 475,
+      "renderedRows": 4,
+      "pass": true
+    },
+    {
+      "lo": 1,
+      "hi": 2,
+      "characters": 371,
+      "words": 500,
+      "links": 801,
+      "renderedRows": 6,
+      "pass": true
+    },
+    {
+      "lo": 1,
+      "hi": 3,
+      "characters": 655,
+      "words": 1000,
+      "links": 1690,
+      "renderedRows": 13,
+      "pass": true
+    },
+    {
+      "lo": 1,
+      "hi": 4,
+      "characters": 1096,
+      "words": 2000,
+      "links": 3512,
+      "renderedRows": 27,
+      "pass": true
+    },
+    {
+      "lo": 1,
+      "hi": 5,
+      "characters": 1527,
+      "words": 3600,
+      "links": 6497,
+      "renderedRows": 41,
+      "pass": true
+    },
+    {
+      "lo": 1,
+      "hi": 6,
+      "characters": 1940,
+      "words": 5400,
+      "links": 9914,
+      "renderedRows": 59,
+      "pass": true
+    },
+    {
+      "lo": 1,
+      "hi": 7,
+      "characters": 3088,
+      "words": 11000,
+      "links": 21560,
+      "renderedRows": 173,
+      "pass": true
+    },
+    {
+      "lo": 2,
+      "hi": 2,
+      "characters": 200,
+      "words": 200,
+      "links": 326,
+      "renderedRows": 2,
+      "pass": true
+    },
+    {
+      "lo": 2,
+      "hi": 3,
+      "characters": 565,
+      "words": 700,
+      "links": 1215,
+      "renderedRows": 9,
+      "pass": true
+    },
+    {
+      "lo": 2,
+      "hi": 4,
+      "characters": 1048,
+      "words": 1700,
+      "links": 3037,
+      "renderedRows": 23,
+      "pass": true
+    },
+    {
+      "lo": 2,
+      "hi": 5,
+      "characters": 1498,
+      "words": 3300,
+      "links": 6022,
+      "renderedRows": 37,
+      "pass": true
+    },
+    {
+      "lo": 2,
+      "hi": 6,
+      "characters": 1918,
+      "words": 5100,
+      "links": 9439,
+      "renderedRows": 55,
+      "pass": true
+    },
+    {
+      "lo": 2,
+      "hi": 7,
+      "characters": 3071,
+      "words": 10700,
+      "links": 21085,
+      "renderedRows": 169,
+      "pass": true
+    },
+    {
+      "lo": 3,
+      "hi": 3,
+      "characters": 480,
+      "words": 500,
+      "links": 889,
+      "renderedRows": 7,
+      "pass": true
+    },
+    {
+      "lo": 3,
+      "hi": 4,
+      "characters": 1002,
+      "words": 1500,
+      "links": 2711,
+      "renderedRows": 21,
+      "pass": true
+    },
+    {
+      "lo": 3,
+      "hi": 5,
+      "characters": 1473,
+      "words": 3100,
+      "links": 5696,
+      "renderedRows": 35,
+      "pass": true
+    },
+    {
+      "lo": 3,
+      "hi": 6,
+      "characters": 1899,
+      "words": 4900,
+      "links": 9113,
+      "renderedRows": 53,
+      "pass": true
+    },
+    {
+      "lo": 3,
+      "hi": 7,
+      "characters": 3060,
+      "words": 10500,
+      "links": 20759,
+      "renderedRows": 167,
+      "pass": true
+    },
+    {
+      "lo": 4,
+      "hi": 4,
+      "characters": 803,
+      "words": 1000,
+      "links": 1822,
+      "renderedRows": 14,
+      "pass": true
+    },
+    {
+      "lo": 4,
+      "hi": 5,
+      "characters": 1376,
+      "words": 2600,
+      "links": 4807,
+      "renderedRows": 28,
+      "pass": true
+    },
+    {
+      "lo": 4,
+      "hi": 6,
+      "characters": 1838,
+      "words": 4400,
+      "links": 8224,
+      "renderedRows": 46,
+      "pass": true
+    },
+    {
+      "lo": 4,
+      "hi": 7,
+      "characters": 3030,
+      "words": 10000,
+      "links": 19870,
+      "renderedRows": 160,
+      "pass": true
+    },
+    {
+      "lo": 5,
+      "hi": 5,
+      "characters": 1130,
+      "words": 1600,
+      "links": 2985,
+      "renderedRows": 14,
+      "pass": true
+    },
+    {
+      "lo": 5,
+      "hi": 6,
+      "characters": 1705,
+      "words": 3400,
+      "links": 6402,
+      "renderedRows": 32,
+      "pass": true
+    },
+    {
+      "lo": 5,
+      "hi": 7,
+      "characters": 2979,
+      "words": 9000,
+      "links": 18048,
+      "renderedRows": 146,
+      "pass": true
+    },
+    {
+      "lo": 6,
+      "hi": 6,
+      "characters": 1342,
+      "words": 1800,
+      "links": 3417,
+      "renderedRows": 18,
+      "pass": true
+    },
+    {
+      "lo": 6,
+      "hi": 7,
+      "characters": 2893,
+      "words": 7400,
+      "links": 15063,
+      "renderedRows": 132,
+      "pass": true
+    },
+    {
+      "lo": 7,
+      "hi": 7,
+      "characters": 2745,
+      "words": 5600,
+      "links": 11646,
+      "renderedRows": 114,
+      "pass": true
+    }
+  ],
+  "checks": [
+    "Anonymous load; 40 cards; no word rows before expansion",
+    "Search 学 passed",
+    "Search 学生 passed",
+    "Search xuéshēng passed",
+    "Search xuesheng passed",
+    "Search student passed",
+    "All three hide/reveal controls passed",
+    "No horizontal overflow at 320px",
+    "No horizontal overflow at 375px",
+    "No horizontal overflow at 768px",
+    "Pagination, language switch, loaded LXGW fallback font passed"
+  ],
+  "errors": [],
+  "resources": [
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/style.css",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/app.js",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/upgrade-model.js",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/upgrade.js",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/data/hsk.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/data/upgrade/hanzi_readings.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/data/upgrade/polyphonic_index.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/data/upgrade/pinyin_index.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/data/upgrade/similar_hanzi.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/data/upgrade/component_index.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/data/upgrade/radical_index.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/data/upgrade/shape_index.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/data/upgrade/writing_index.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/data/upgrade/sound_shape_pairs.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8770/hsk-hanzi-tree/assets/lxgw-wenkai-web.woff2",
+      "status": 200
+    }
+  ]
+}

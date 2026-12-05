@@ -1,0 +1,20 @@
+{
+  "source": "HanziTree_Upgrade_Package.zip / V6",
+  "baseCommit": "566a2cf2b80ec568c2d6e0b6c6413b8c2c5325a9",
+  "wordDifferences": 0,
+  "characterSnapshotIdentical": true,
+  "manifestFilesVerified": 28,
+  "imported": {
+    "classroom_pilot_questions.json": "f014fa297b4b9b0139d4af08fc1beffb51d3dbd0336723feda286e5725be7830",
+    "sound_shape_pairs.json": "ac93ff4425e330803aabed6e70a7e00fbd047b08f7feb3a0fdf7fc8bc91ff74f",
+    "radical_index.json": "7e481dc71bf018ff8bb713ec084b5f280c49e14ac5bba2e0123b31f1d94dd7ad",
+    "polyphonic_index.json": "830d48879be77280a998743240d6260739440ca06367f1cfd0785fe26e0cf4d1",
+    "writing_index.json": "07fb83b631d395445ae181ba9140cd73f0aa24ab89fce692337a36196c80fdbd",
+    "component_index.json": "9b727068d664a2db5f0117b1d7c66b6addc10d9277ec33859c2360419733f54d",
+    "similar_hanzi.json": "f7766bc5408aad9099c22add023c66eadd3bbfba6988e743004c4762a09553d5",
+    "hanzi_readings.json": "6043d426b3efbac3f1a3334a51f13c374afce9b2534b97b05b59531d0ab1d13b",
+    "shape_index.json": "483d260a13db7f2509ac333e485e72e9828bf9e9b20831516757a25fdad0b5c7",
+    "pinyin_index.json": "f1541a441e1c8e1e30c8d14a40d8688f0761dd8a182e5783bcec4429fa0acdf4"
+  },
+  "supplement_sha256": "d4c74f542d6479a2b65053fe21c45019fff4ac24aa15de59abb8cb81037054f3"
+}

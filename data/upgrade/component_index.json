@@ -1,0 +1,1161 @@
+[
+  {
+    "component": "青",
+    "characters": [
+      "情",
+      "精",
+      "清",
+      "请",
+      "青",
+      "睛",
+      "猜",
+      "晴"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 130
+  },
+  {
+    "component": "生",
+    "characters": [
+      "生",
+      "性",
+      "姓",
+      "牲"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 121
+  },
+  {
+    "component": "方",
+    "characters": [
+      "方",
+      "放",
+      "防",
+      "房",
+      "仿",
+      "访",
+      "妨",
+      "坊",
+      "纺"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 119
+  },
+  {
+    "component": "各",
+    "characters": [
+      "路",
+      "客",
+      "格",
+      "略",
+      "各",
+      "络"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 90
+  },
+  {
+    "component": "也",
+    "characters": [
+      "地",
+      "他",
+      "也",
+      "池",
+      "她",
+      "驰"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 86
+  },
+  {
+    "component": "主",
+    "characters": [
+      "主",
+      "往",
+      "住",
+      "注",
+      "驻",
+      "柱"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 85
+  },
+  {
+    "component": "音",
+    "characters": [
+      "意",
+      "音",
+      "暗"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 83
+  },
+  {
+    "component": "其",
+    "characters": [
+      "期",
+      "其",
+      "基",
+      "棋",
+      "旗",
+      "欺"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 82
+  },
+  {
+    "component": "中",
+    "characters": [
+      "中",
+      "种",
+      "冲",
+      "忠",
+      "钟",
+      "肿"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 81
+  },
+  {
+    "component": "分",
+    "characters": [
+      "分",
+      "份",
+      "粉",
+      "扮",
+      "贫",
+      "盆",
+      "芬"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 81
+  },
+  {
+    "component": "工",
+    "characters": [
+      "工",
+      "功",
+      "红",
+      "攻",
+      "江",
+      "贡"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 79
+  },
+  {
+    "component": "相",
+    "characters": [
+      "相",
+      "想",
+      "箱"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 75
+  },
+  {
+    "component": "里",
+    "characters": [
+      "理",
+      "里",
+      "埋",
+      "厘",
+      "狸"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 74
+  },
+  {
+    "component": "寺",
+    "characters": [
+      "特",
+      "持",
+      "待",
+      "等",
+      "诗",
+      "寺",
+      "侍"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 73
+  },
+  {
+    "component": "交",
+    "characters": [
+      "交",
+      "效",
+      "较",
+      "校",
+      "胶",
+      "郊",
+      "咬",
+      "绞"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 72
+  },
+  {
+    "component": "寸",
+    "characters": [
+      "对",
+      "讨",
+      "守",
+      "付",
+      "村",
+      "寸"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 71
+  },
+  {
+    "component": "古",
+    "characters": [
+      "苦",
+      "古",
+      "固",
+      "故",
+      "估",
+      "枯",
+      "姑"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 66
+  },
+  {
+    "component": "丁",
+    "characters": [
+      "打",
+      "订",
+      "钉",
+      "丁",
+      "叮",
+      "盯"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 64
+  },
+  {
+    "component": "长",
+    "characters": [
+      "长",
+      "张",
+      "涨",
+      "账",
+      "帐"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 64
+  },
+  {
+    "component": "合",
+    "characters": [
+      "合",
+      "答",
+      "恰",
+      "拾",
+      "洽",
+      "哈"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 62
+  },
+  {
+    "component": "令",
+    "characters": [
+      "领",
+      "冷",
+      "零",
+      "令",
+      "龄",
+      "铃",
+      "岭"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 61
+  },
+  {
+    "component": "反",
+    "characters": [
+      "反",
+      "饭",
+      "版",
+      "板",
+      "返",
+      "贩"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 60
+  },
+  {
+    "component": "及",
+    "characters": [
+      "级",
+      "及",
+      "极",
+      "吸",
+      "圾"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 59
+  },
+  {
+    "component": "斤",
+    "characters": [
+      "近",
+      "折",
+      "听",
+      "斤",
+      "析"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 59
+  },
+  {
+    "component": "可",
+    "characters": [
+      "可",
+      "何",
+      "河",
+      "呵",
+      "苛"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 56
+  },
+  {
+    "component": "马",
+    "characters": [
+      "马",
+      "验",
+      "码",
+      "驾",
+      "骗",
+      "驻",
+      "妈",
+      "驶",
+      "吗",
+      "骑",
+      "骄",
+      "骂",
+      "蚂"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 56
+  },
+  {
+    "component": "乍",
+    "characters": [
+      "作",
+      "炸",
+      "诈",
+      "昨"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 55
+  },
+  {
+    "component": "元",
+    "characters": [
+      "远",
+      "园",
+      "元",
+      "玩",
+      "顽"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 54
+  },
+  {
+    "component": "兑",
+    "characters": [
+      "说",
+      "脱",
+      "税",
+      "阅",
+      "兑",
+      "悦"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 54
+  },
+  {
+    "component": "同",
+    "characters": [
+      "同",
+      "洞",
+      "铜",
+      "筒"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 51
+  },
+  {
+    "component": "羊",
+    "characters": [
+      "样",
+      "鲜",
+      "群",
+      "洋",
+      "详",
+      "祥",
+      "羊"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 51
+  },
+  {
+    "component": "高",
+    "characters": [
+      "高",
+      "搞",
+      "稿"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 51
+  },
+  {
+    "component": "舌",
+    "characters": [
+      "话",
+      "活",
+      "括",
+      "刮",
+      "舌"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 50
+  },
+  {
+    "component": "包",
+    "characters": [
+      "包",
+      "跑",
+      "抱",
+      "泡",
+      "饱",
+      "胞",
+      "炮",
+      "雹"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 49
+  },
+  {
+    "component": "夬",
+    "characters": [
+      "快",
+      "决",
+      "缺",
+      "块",
+      "诀"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 48
+  },
+  {
+    "component": "平",
+    "characters": [
+      "平",
+      "评",
+      "苹",
+      "坪"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 48
+  },
+  {
+    "component": "咸",
+    "characters": [
+      "感",
+      "减",
+      "喊",
+      "咸"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 47
+  },
+  {
+    "component": "白",
+    "characters": [
+      "白",
+      "迫",
+      "怕",
+      "拍",
+      "伯",
+      "泊",
+      "柏"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 47
+  },
+  {
+    "component": "肖",
+    "characters": [
+      "消",
+      "销",
+      "稍",
+      "削",
+      "肖",
+      "悄",
+      "俏",
+      "梢"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 47
+  },
+  {
+    "component": "欠",
+    "characters": [
+      "次",
+      "欢",
+      "饮",
+      "吹",
+      "欠",
+      "欲"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 46
+  },
+  {
+    "component": "皮",
+    "characters": [
+      "破",
+      "波",
+      "皮",
+      "被",
+      "疲",
+      "彼",
+      "披",
+      "坡"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 46
+  },
+  {
+    "component": "台",
+    "characters": [
+      "台",
+      "治",
+      "始",
+      "胎",
+      "抬",
+      "怡"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 45
+  },
+  {
+    "component": "莫",
+    "characters": [
+      "模",
+      "幕",
+      "墓",
+      "莫",
+      "摸",
+      "漠",
+      "慕",
+      "募",
+      "膜",
+      "暮"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 45
+  },
+  {
+    "component": "安",
+    "characters": [
+      "安",
+      "案",
+      "按"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 43
+  },
+  {
+    "component": "由",
+    "characters": [
+      "油",
+      "由",
+      "邮",
+      "抽",
+      "袖",
+      "迪"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 42
+  },
+  {
+    "component": "少",
+    "characters": [
+      "少",
+      "妙",
+      "沙",
+      "吵",
+      "炒",
+      "秒",
+      "抄",
+      "纱"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 41
+  },
+  {
+    "component": "票",
+    "characters": [
+      "标",
+      "票",
+      "漂",
+      "飘"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 41
+  },
+  {
+    "component": "艮",
+    "characters": [
+      "限",
+      "根",
+      "跟",
+      "银",
+      "恨",
+      "狠",
+      "很"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 41
+  },
+  {
+    "component": "吉",
+    "characters": [
+      "结",
+      "洁",
+      "吉"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 40
+  },
+  {
+    "component": "半",
+    "characters": [
+      "半",
+      "判",
+      "伴",
+      "胖",
+      "拌"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 39
+  },
+  {
+    "component": "者",
+    "characters": [
+      "者",
+      "都",
+      "著",
+      "诸",
+      "堵",
+      "绪",
+      "赌",
+      "煮",
+      "睹"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 39
+  },
+  {
+    "component": "直",
+    "characters": [
+      "直",
+      "值",
+      "植",
+      "殖"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 38
+  },
+  {
+    "component": "且",
+    "characters": [
+      "组",
+      "阻",
+      "且",
+      "祖",
+      "租"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 36
+  },
+  {
+    "component": "亥",
+    "characters": [
+      "刻",
+      "核",
+      "孩",
+      "该",
+      "咳",
+      "骇"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 35
+  },
+  {
+    "component": "咅",
+    "characters": [
+      "部",
+      "培",
+      "倍",
+      "陪",
+      "赔",
+      "剖"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 34
+  },
+  {
+    "component": "戈",
+    "characters": [
+      "战",
+      "划",
+      "戏",
+      "找",
+      "戈"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 34
+  },
+  {
+    "component": "才",
+    "characters": [
+      "才",
+      "材",
+      "财"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 34
+  },
+  {
+    "component": "昔",
+    "characters": [
+      "错",
+      "借",
+      "惜",
+      "措",
+      "蜡",
+      "腊",
+      "昔"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 34
+  },
+  {
+    "component": "果",
+    "characters": [
+      "果",
+      "课",
+      "裸",
+      "颗",
+      "棵"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 34
+  },
+  {
+    "component": "京",
+    "characters": [
+      "惊",
+      "凉",
+      "谅",
+      "京",
+      "晾",
+      "鲸"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 32
+  },
+  {
+    "component": "每",
+    "characters": [
+      "海",
+      "悔",
+      "每",
+      "梅"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 32
+  },
+  {
+    "component": "户",
+    "characters": [
+      "护",
+      "户",
+      "炉"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 31
+  },
+  {
+    "component": "支",
+    "characters": [
+      "支",
+      "技",
+      "肢",
+      "枝"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 31
+  },
+  {
+    "component": "受",
+    "characters": [
+      "受",
+      "授"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 30
+  },
+  {
+    "component": "采",
+    "characters": [
+      "采",
+      "彩",
+      "菜",
+      "踩"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 30
+  },
+  {
+    "component": "亡",
+    "characters": [
+      "忙",
+      "忘",
+      "亡",
+      "盲",
+      "芒"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 28
+  },
+  {
+    "component": "良",
+    "characters": [
+      "良",
+      "浪",
+      "朗",
+      "娘",
+      "狼",
+      "粮"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 27
+  },
+  {
+    "component": "炎",
+    "characters": [
+      "谈",
+      "淡",
+      "炎",
+      "痰"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 26
+  },
+  {
+    "component": "非",
+    "characters": [
+      "非",
+      "悲",
+      "辈"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 26
+  },
+  {
+    "component": "竟",
+    "characters": [
+      "境",
+      "镜",
+      "竟"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 24
+  },
+  {
+    "component": "吾",
+    "characters": [
+      "语",
+      "悟"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 23
+  },
+  {
+    "component": "卑",
+    "characters": [
+      "牌",
+      "碑",
+      "卑",
+      "脾",
+      "啤"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 22
+  },
+  {
+    "component": "谷",
+    "characters": [
+      "俗",
+      "欲",
+      "谷",
+      "浴",
+      "裕"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 22
+  },
+  {
+    "component": "韦",
+    "characters": [
+      "围",
+      "违",
+      "伟",
+      "纬"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 22
+  },
+  {
+    "component": "木",
+    "characters": [
+      "休",
+      "木",
+      "林",
+      "森",
+      "沐"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 21
+  },
+  {
+    "component": "泉",
+    "characters": [
+      "源",
+      "泉"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 20
+  },
+  {
+    "component": "禺",
+    "characters": [
+      "遇",
+      "偶",
+      "寓",
+      "愚"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 20
+  },
+  {
+    "component": "奇",
+    "characters": [
+      "奇",
+      "寄",
+      "椅",
+      "骑",
+      "崎"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 19
+  },
+  {
+    "component": "止",
+    "characters": [
+      "止",
+      "址"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 19
+  },
+  {
+    "component": "爰",
+    "characters": [
+      "暖",
+      "缓",
+      "援"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 19
+  },
+  {
+    "component": "巴",
+    "characters": [
+      "巴",
+      "把",
+      "吧",
+      "爸",
+      "爬",
+      "疤"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 16
+  },
+  {
+    "component": "易",
+    "characters": [
+      "易",
+      "赐",
+      "踢",
+      "惕",
+      "锡"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 16
+  },
+  {
+    "component": "章",
+    "characters": [
+      "章",
+      "障",
+      "彰"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 16
+  },
+  {
+    "component": "尧",
+    "characters": [
+      "烧",
+      "绕",
+      "晓",
+      "浇"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 15
+  },
+  {
+    "component": "胡",
+    "characters": [
+      "胡",
+      "糊",
+      "湖",
+      "蝴"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 15
+  },
+  {
+    "component": "曼",
+    "characters": [
+      "漫",
+      "慢",
+      "蔓"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 14
+  },
+  {
+    "component": "甫",
+    "characters": [
+      "捕",
+      "铺",
+      "辅",
+      "哺"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 14
+  },
+  {
+    "component": "冈",
+    "characters": [
+      "刚",
+      "纲",
+      "钢"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 11
+  },
+  {
+    "component": "牙",
+    "characters": [
+      "牙",
+      "芽",
+      "呀",
+      "鸦"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 11
+  },
+  {
+    "component": "央",
+    "characters": [
+      "英",
+      "映",
+      "央",
+      "秧"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 10
+  },
+  {
+    "component": "辛",
+    "characters": [
+      "辣",
+      "辛"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 9
+  },
+  {
+    "component": "乔",
+    "characters": [
+      "桥",
+      "娇",
+      "骄",
+      "轿"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 8
+  },
+  {
+    "component": "我",
+    "characters": [
+      "我",
+      "饿",
+      "鹅"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 7
+  },
+  {
+    "component": "朱",
+    "characters": [
+      "殊",
+      "珠",
+      "株",
+      "朱"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 7
+  },
+  {
+    "component": "宛",
+    "characters": [
+      "碗",
+      "婉",
+      "腕"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 4
+  },
+  {
+    "component": "罗",
+    "characters": [
+      "逻",
+      "罗",
+      "萝"
+    ],
+    "status": "selected_visible_component_family",
+    "frequency_sum": 4
+  }
+]

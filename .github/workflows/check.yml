@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: node --check app.js
+      - run: node --check app.js && node --check upgrade.js && node --check upgrade-model.js
       - name: Check release exclusions and license files
         run: |
           test -s licenses/LXGW-OFL.txt
@@ -16,3 +16,10 @@ jobs:
           test ! -e assets/hsk-kaiti.ttf
           test ! -d originals
           python3 scripts/validate.py
+          node scripts/validate-upgrade.cjs
+      - run: python3 scripts/build.py --local-preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hanzi-tree-upgrade-preview
+          path: _site
+          retention-days: 14

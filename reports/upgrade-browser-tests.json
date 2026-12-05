@@ -1,0 +1,217 @@
+{
+  "at": "2026-12-05T02:50:14.489Z",
+  "url": "http://127.0.0.1:8770/hsk-hanzi-tree/",
+  "browser": "158.0.8127.108",
+  "ranges": [
+    {
+      "lo": 1,
+      "hi": 1,
+      "readings": 1,
+      "pilot": 15,
+      "pass": true
+    },
+    {
+      "lo": 1,
+      "hi": 2,
+      "readings": 3,
+      "pilot": 32,
+      "pass": true
+    },
+    {
+      "lo": 1,
+      "hi": 3,
+      "readings": 6,
+      "pilot": 63,
+      "pass": true
+    },
+    {
+      "lo": 1,
+      "hi": 4,
+      "readings": 8,
+      "pilot": 69,
+      "pass": true
+    },
+    {
+      "lo": 1,
+      "hi": 5,
+      "readings": 8,
+      "pilot": 70,
+      "pass": true
+    },
+    {
+      "lo": 1,
+      "hi": 6,
+      "readings": 9,
+      "pilot": 71,
+      "pass": true
+    },
+    {
+      "lo": 1,
+      "hi": 7,
+      "readings": 11,
+      "pilot": 71,
+      "pass": true
+    },
+    {
+      "lo": 2,
+      "hi": 2,
+      "readings": 2,
+      "pilot": 12,
+      "pass": true
+    },
+    {
+      "lo": 2,
+      "hi": 3,
+      "readings": 6,
+      "pilot": 37,
+      "pass": true
+    },
+    {
+      "lo": 2,
+      "hi": 4,
+      "readings": 8,
+      "pilot": 38,
+      "pass": true
+    },
+    {
+      "lo": 2,
+      "hi": 5,
+      "readings": 8,
+      "pilot": 39,
+      "pass": true
+    },
+    {
+      "lo": 2,
+      "hi": 6,
+      "readings": 9,
+      "pilot": 39,
+      "pass": true
+    },
+    {
+      "lo": 2,
+      "hi": 7,
+      "readings": 11,
+      "pilot": 39,
+      "pass": true
+    },
+    {
+      "lo": 3,
+      "hi": 3,
+      "readings": 4,
+      "pilot": 25,
+      "pass": true
+    },
+    {
+      "lo": 3,
+      "hi": 4,
+      "readings": 6,
+      "pilot": 25,
+      "pass": true
+    },
+    {
+      "lo": 3,
+      "hi": 5,
+      "readings": 6,
+      "pilot": 26,
+      "pass": true
+    },
+    {
+      "lo": 3,
+      "hi": 6,
+      "readings": 8,
+      "pilot": 26,
+      "pass": true
+    },
+    {
+      "lo": 3,
+      "hi": 7,
+      "readings": 11,
+      "pilot": 26,
+      "pass": true
+    },
+    {
+      "lo": 4,
+      "hi": 4,
+      "readings": 5,
+      "pilot": 0,
+      "pass": true
+    },
+    {
+      "lo": 4,
+      "hi": 5,
+      "readings": 5,
+      "pilot": 0,
+      "pass": true
+    },
+    {
+      "lo": 4,
+      "hi": 6,
+      "readings": 8,
+      "pilot": 0,
+      "pass": true
+    },
+    {
+      "lo": 4,
+      "hi": 7,
+      "readings": 11,
+      "pilot": 0,
+      "pass": true
+    },
+    {
+      "lo": 5,
+      "hi": 5,
+      "readings": 5,
+      "pilot": 0,
+      "pass": true
+    },
+    {
+      "lo": 5,
+      "hi": 6,
+      "readings": 8,
+      "pilot": 0,
+      "pass": true
+    },
+    {
+      "lo": 5,
+      "hi": 7,
+      "readings": 11,
+      "pilot": 0,
+      "pass": true
+    },
+    {
+      "lo": 6,
+      "hi": 6,
+      "readings": 5,
+      "pilot": 0,
+      "pass": true
+    },
+    {
+      "lo": 6,
+      "hi": 7,
+      "readings": 11,
+      "pilot": 0,
+      "pass": true
+    },
+    {
+      "lo": 7,
+      "hi": 7,
+      "readings": 10,
+      "pilot": 0,
+      "pass": true
+    }
+  ],
+  "checks": [
+    "行 exact reading-word associations",
+    "乐 exact reading-word associations",
+    "觉 exact reading-word associations",
+    "Toned, toneless, numbered pinyin; ü/u distinct",
+    "Sandhi base, neutral excluded from polyphony, erhua suffix excluded",
+    "Four requested shape pairs",
+    "Component, radical, strokes",
+    "Character-detail reading replaces full list, persists through hiding, resets to all",
+    "Wrong answer and persisted progress",
+    "All 71 IDs graded via UI; 75 answers with round padding",
+    "5 modules at 1280/768/375/320; language/fonts; no candidate bank or browser errors"
+  ],
+  "errors": []
+}
