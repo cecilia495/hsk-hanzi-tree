@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": [
+    "New-module three hide/reveal controls via keyboard",
+    "New-module pagination and no results",
+    "Three practice types, ten-question sessions",
+    "Empty mistake pool disabled",
+    "Storage unavailable: session still works",
+    "Failed derived-data load, retry recovery, base tree preserved"
+  ],
+  "errors": [],
+  "url": "https://cecilia495.github.io/hsk-hanzi-tree/",
+  "testedAt": "2026-12-05T03:01:28.751286+00:00"
+}

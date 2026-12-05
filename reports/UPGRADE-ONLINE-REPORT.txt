@@ -1,0 +1,25 @@
+HSK 汉字树 V6 正式上线验收报告
+验收日期：2026-12-05
+正式网址：https://cecilia495.github.io/hsk-hanzi-tree/
+仓库：https://github.com/cecilia495/hsk-hanzi-tree
+用户明确确认“同意 请发布”后合并 PR #1。
+发布提交：644e1fe6e51b3e9f89fc9540730a96016bf7561b
+Pages：https://github.com/cecilia495/hsk-hanzi-tree/actions/runs/47470634792（成功）
+Source checks：https://github.com/cecilia495/hsk-hanzi-tree/actions/runs/47470634806（成功）
+
+实际通过正式 HTTPS 网址执行 Chrome 158.0.8127.108 浏览器操作测试：
+1. 无需登录加载；保留按需渲染、40项分页与全局排名。
+2. 全部28种等级范围：原有数量、词语显示、新模块读音/相关字/练习筛选通过。
+3. 汉字、词语、有调/无调/数字拼音、英文搜索，分页、语言切换、隐藏逐项揭示通过。
+4. 行、乐、觉读音与原始word_ids逐一一致；变调、轻声与儿化规则通过。
+5. 未/末、土/士、喝/渴、辨/辩及其词语关联通过；部件、部首、参考笔画检索通过。
+6. 71个唯一试用题ID通过实际点击正确选项判分（补足轮次共75次），三题型10题轮次通过；错答、刷新恢复、错题记录通过。
+7. 五个模块于1280、768、375、320像素宽度检查无横向溢出。手机和平板是Chrome视口模拟，未声称真机或所有浏览器认证。
+8. 字体加载成功，正常使用浏览器错误列表为空。另行注入资源失败及存储不可用，重试/会话降级通过。
+9. 从正式网站下载18项代码、数据和字体资源，与验收源码逐字节一致。完整保留3,088字、11,000词、21,560关联。
+10. 原始V27 SHA256：524229f5000c066ba8f9f9e07cb143dfae35f080d7f2b90ed3e894671c723b6e。
+完整候选题库未部署。中文伴及chinese仓库未修改。
+
+证据：reports/online/ 下JSON报告与实际线上截图；本地开发验收保留于UPGRADE-TEST-REPORT.txt。
+授权记录：THIRD-PARTY-NOTICES.txt、release-rights.json、UPGRADE-DATA-NOTES.txt及licenses/。用户确认原创英文与发布批准；未将此记为CTI专项再分发许可，原有许可证据缺项仍如实披露。字体沿用OFL许可证，补充子集同源。
+回滚：git revert -m 1 644e1fe6e51b3e9f89fc9540730a96016bf7561b 后推送main，由现有Pages工作流部署。不要强制回退历史或恢复旧未授权字体。

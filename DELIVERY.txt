@@ -1,0 +1,8 @@
+HSK 汉字树 V6 已正式发布
+正式网址：https://cecilia495.github.io/hsk-hanzi-tree/
+仓库：https://github.com/cecilia495/hsk-hanzi-tree
+合并提交：644e1fe6e51b3e9f89fc9540730a96016bf7561b
+Pages部署成功：https://github.com/cecilia495/hsk-hanzi-tree/actions/runs/47470634792
+线上验收：reports/UPGRADE-ONLINE-REPORT.txt
+授权依据与限制：THIRD-PARTY-NOTICES.txt、UPGRADE-DATA-NOTES.txt
+回滚：撤销升级合并提交（git revert -m 1 644e1fe6e51b3e9f89fc9540730a96016bf7561b），再运行现有Pages流程。

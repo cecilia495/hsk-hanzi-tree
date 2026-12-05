@@ -10,6 +10,6 @@ Website: https://cecilia495.github.io/hsk-hanzi-tree/
 
 Public deployment is explicitly approved by the publisher. No CTI-specific redistribution license document was supplied; that limitation is disclosed separately from publisher approval. This is an independent, unofficial teaching tool. English glosses are not official translations. Fonts are local KaiTi/STKaiti with an OFL-licensed LXGW WenKai fallback.
 
-## V6 upgrade preview
+## V6 upgrade
 
-This branch adds Sounds, Shapes, Components and a 71-question classroom pilot. It is awaiting owner review; production remains unchanged. See [upgrade usage and rollback](UPGRADE.txt) and [current test report](reports/UPGRADE-TEST-REPORT.txt).
+The published site includes Sounds, Shapes, Components and a 71-question classroom pilot. The owner approved release on 2026-12-05. See [upgrade usage and rollback](UPGRADE.txt) and [online acceptance report](reports/UPGRADE-ONLINE-REPORT.txt).

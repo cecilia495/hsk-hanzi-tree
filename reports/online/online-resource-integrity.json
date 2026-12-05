@@ -1,0 +1,116 @@
+{
+  "url": "https://cecilia495.github.io/hsk-hanzi-tree/",
+  "characters": 3088,
+  "words": 11000,
+  "associations": 21560,
+  "resources": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "2446abcf24a87ea14b10af276b464d0b78aed649dea8acbc26c5b4d4c6095e1e",
+      "exact_match": true
+    },
+    {
+      "path": "app.js",
+      "status": 200,
+      "sha256": "b280d93df24a3033bb9d0b62c765e677c60d4b5c4be6da3eb8ad35849a09e81e",
+      "exact_match": true
+    },
+    {
+      "path": "upgrade.js",
+      "status": 200,
+      "sha256": "c01ef5726dff7f511299a285f87453868129be9fd6d1ca3f2aa88a8987d6b422",
+      "exact_match": true
+    },
+    {
+      "path": "upgrade-model.js",
+      "status": 200,
+      "sha256": "bcacd24360858286e1b703bad81f73e3f9d0b80adae534a2f434ed37a15995ee",
+      "exact_match": true
+    },
+    {
+      "path": "style.css",
+      "status": 200,
+      "sha256": "0ca87cf138ce19771eec5f9cfe52f560120cac5bff9f28cc09ac3bd10e8fe820",
+      "exact_match": true
+    },
+    {
+      "path": "data/hsk.json",
+      "status": 200,
+      "sha256": "524229f5000c066ba8f9f9e07cb143dfae35f080d7f2b90ed3e894671c723b6e",
+      "exact_match": true
+    },
+    {
+      "path": "data/upgrade/classroom_pilot_questions.json",
+      "status": 200,
+      "sha256": "f014fa297b4b9b0139d4af08fc1beffb51d3dbd0336723feda286e5725be7830",
+      "exact_match": true
+    },
+    {
+      "path": "data/upgrade/sound_shape_pairs.json",
+      "status": 200,
+      "sha256": "ac93ff4425e330803aabed6e70a7e00fbd047b08f7feb3a0fdf7fc8bc91ff74f",
+      "exact_match": true
+    },
+    {
+      "path": "data/upgrade/radical_index.json",
+      "status": 200,
+      "sha256": "7e481dc71bf018ff8bb713ec084b5f280c49e14ac5bba2e0123b31f1d94dd7ad",
+      "exact_match": true
+    },
+    {
+      "path": "data/upgrade/polyphonic_index.json",
+      "status": 200,
+      "sha256": "830d48879be77280a998743240d6260739440ca06367f1cfd0785fe26e0cf4d1",
+      "exact_match": true
+    },
+    {
+      "path": "data/upgrade/writing_index.json",
+      "status": 200,
+      "sha256": "07fb83b631d395445ae181ba9140cd73f0aa24ab89fce692337a36196c80fdbd",
+      "exact_match": true
+    },
+    {
+      "path": "data/upgrade/component_index.json",
+      "status": 200,
+      "sha256": "9b727068d664a2db5f0117b1d7c66b6addc10d9277ec33859c2360419733f54d",
+      "exact_match": true
+    },
+    {
+      "path": "data/upgrade/similar_hanzi.json",
+      "status": 200,
+      "sha256": "f7766bc5408aad9099c22add023c66eadd3bbfba6988e743004c4762a09553d5",
+      "exact_match": true
+    },
+    {
+      "path": "data/upgrade/hanzi_readings.json",
+      "status": 200,
+      "sha256": "6043d426b3efbac3f1a3334a51f13c374afce9b2534b97b05b59531d0ab1d13b",
+      "exact_match": true
+    },
+    {
+      "path": "data/upgrade/shape_index.json",
+      "status": 200,
+      "sha256": "483d260a13db7f2509ac333e485e72e9828bf9e9b20831516757a25fdad0b5c7",
+      "exact_match": true
+    },
+    {
+      "path": "data/upgrade/pinyin_index.json",
+      "status": 200,
+      "sha256": "f1541a441e1c8e1e30c8d14a40d8688f0761dd8a182e5783bcec4429fa0acdf4",
+      "exact_match": true
+    },
+    {
+      "path": "assets/lxgw-wenkai-web.woff2",
+      "status": 200,
+      "sha256": "12e4b2d513154eef2784b519c7ce336822c0052d5caa28986e99f0ea6d3a5958",
+      "exact_match": true
+    },
+    {
+      "path": "assets/lxgw-wenkai-upgrade.woff2",
+      "status": 200,
+      "sha256": "d4c74f542d6479a2b65053fe21c45019fff4ac24aa15de59abb8cb81037054f3",
+      "exact_match": true
+    }
+  ]
+}
